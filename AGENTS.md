@@ -2,6 +2,11 @@
 
 Trabaja en este repositorio y en el material privado entregado expresamente para él. Remoto autorizado `https://github.com/sichuanexperience/sichuanexperience.github.io.git`. Comprueba el estado de Git, la rama y el remoto antes de modificar o publicar. Respeta cambios ajenos, permisos de GitHub y protecciones de rama. Usa una sesión autorizada de GitHub CLI. Mantén credenciales y correo personal fuera de salidas y commits.
 
+## Acceso y publicación
+
+- Sigue el [procedimiento de acceso del README](README.md#acceso-al-repositorio). La nota privada `documentacion-privada/ACCESO_REPOSITORIO.txt` identifica el clon de WSL y la cuenta administradora de este proyecto.
+- Reutiliza la sesión de GitHub CLI y confirma la cuenta con `gh api user --jq '.login'` antes de enviar cambios. Usa el gestor de credenciales por comando. Si la sesión faltara, pide al titular que complete la autorización de dispositivo en WSL.
+
 ## Criterio editorial
 
 - Trata Sichuan Experience como el recetario de consulta y la memoria culinaria personal del autor. Da prioridad al acceso rápido, a la utilidad al cocinar y a una voz cercana. El sitio público se comparte con personas de confianza y también es accesible para otros lectores.

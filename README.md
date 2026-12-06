@@ -2,6 +2,34 @@
 
 Diario de aprendizaje de la cocina de Sichuan en Zaragoza. Sitio estático en español, con Astro, TypeScript, Markdown, Pagefind, RSS y GitHub Pages.
 
+## Acceso al repositorio
+
+Repositorio `sichuanexperience/sichuanexperience.github.io`, remoto HTTPS `https://github.com/sichuanexperience/sichuanexperience.github.io.git` y rama de publicación `main`. El repositorio y el sitio son públicos. El material editorial privado se guarda fuera del clon. [Repositorio](https://github.com/sichuanexperience/sichuanexperience.github.io) · [Sitio](https://sichuanexperience.github.io/)
+
+En Windows, abre el clon desde la terminal WSL que se usa para el proyecto. Antes de editar o publicar, comprueba el estado del clon, el remoto y la cuenta activa de GitHub CLI.
+
+```bash
+git status --short --branch
+git remote -v
+gh auth status --hostname github.com --active --no-refresh
+gh api user --jq '.login'
+gh repo view sichuanexperience/sichuanexperience.github.io --json nameWithOwner,viewerPermission,defaultBranchRef
+```
+
+Reutiliza la sesión si corresponde a la cuenta autorizada y tiene permiso de escritura. Para ajustar la fuente de Pages, comprueba también el permiso de administración. Si el clon tiene cambios locales o el remoto ha avanzado, revísalos antes de integrar la actualización.
+
+### Recuperar la sesión en WSL
+
+Si GitHub CLI pierde la sesión, inicia el flujo desde WSL. El valor de `GH_BROWSER` se aplica solo al comando y evita que el lanzador de Chrome bloquee la espera.
+
+```bash
+GH_BROWSER=/bin/true gh auth login --hostname github.com --git-protocol https --web
+```
+
+Si GitHub CLI pregunta si debe configurar las credenciales de Git, elige **No** para usar el gestor indicado en el paso de envío. Pulsa Enter en esa terminal cuando se solicite y completa la autorización con la cuenta del proyecto en el navegador de Windows. Introduce el código temporal solo en GitHub. Espera la confirmación en WSL y repite las comprobaciones de cuenta y permiso. [Autenticación de GitHub CLI](https://cli.github.com/manual/gh_auth_login) · [Entrada del código en GitHub](https://github.com/login/device)
+
+Si GitHub rechaza un envío que modifica archivos de `.github/workflows/` por falta del permiso `workflow`, el titular puede autorizarlo con `GH_BROWSER=/bin/true gh auth refresh --hostname github.com --scopes workflow`. Reserva ese permiso adicional para los cambios que lo requieran. [Permisos OAuth de GitHub](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps)
+
 ## Desarrollo
 
 Usa Node 22.23.5, fijado en `.nvmrc`, y npm 11.16.0. En WSL se puede utilizar el gestor de versiones habitual o un Node local aislado. Usa `npm ci` para respetar el lockfile.
@@ -60,9 +88,15 @@ La selección admite `midtones` para recuperar tonos medios, `denoise` como frac
 ## Publicación y reversión
 
 1. Revisa [AGENTS.md](AGENTS.md), compila, ejecuta ambas suites, inspecciona el conjunto previsto y valida el staging con `node scripts/verify.mjs --stage`.
-2. Comprueba `gh auth status`, `git remote -v` y el acceso al repositorio indicado. Pages debe usar **GitHub Actions** en [Settings → Pages](https://github.com/sichuanexperience/sichuanexperience.github.io/settings/pages). Con permisos suficientes, comprueba el estado con `gh api repos/sichuanexperience/sichuanexperience.github.io/pages --jq '{build_type, status, html_url}'`. Para cambiar una fuente heredada, ejecuta `gh api -X PUT repos/sichuanexperience/sichuanexperience.github.io/pages -f build_type=workflow`.
-3. Integra los cambios validados en `main` y envíalos al remoto autorizado. La acción [Validar y publicar en Pages](.github/workflows/pages.yml) ejecuta las comprobaciones, empaqueta `dist` y publica desde `main`. También se puede lanzar manualmente en esa rama desde Actions.
-4. Consulta la ejecución de GitHub Actions y, cuando termine, ejecuta `npm run verify:publication`. Comprueba la portada, artículos, una fotografía, RSS, sitemap, Pagefind y la respuesta 404 en el dominio público. El mismo comando acepta una URL local como argumento.
+2. Sigue las comprobaciones de [acceso al repositorio](#acceso-al-repositorio). Pages debe usar **GitHub Actions** en [Settings → Pages](https://github.com/sichuanexperience/sichuanexperience.github.io/settings/pages). Comprueba el estado con `gh api repos/sichuanexperience/sichuanexperience.github.io/pages --jq '{build_type, status, html_url}'`. Para restablecer la fuente si figura `legacy`, ejecuta `gh api -X PUT repos/sichuanexperience/sichuanexperience.github.io/pages -f build_type=workflow` con permisos de administración.
+3. Integra los cambios validados en `main` y envíalos al remoto autorizado. Este comando usa la sesión de GitHub CLI como gestor de credenciales para un solo envío.
+
+   ```bash
+   git -c credential.helper= \
+     -c 'credential.https://github.com.helper=!gh auth git-credential' push origin main
+   ```
+
+4. La acción [Validar y publicar en Pages](.github/workflows/pages.yml) ejecuta las comprobaciones, empaqueta `dist` y publica desde `main`. Busca la ejecución del commit con `gh run list --workflow pages.yml --branch main --commit "$(git rev-parse HEAD)"`. Cuando termine, ejecuta `npm run verify:publication` para comprobar la edición desde el dominio público.
 
 Ante una compilación fallida, revisa el primer error en la acción y reproduce con el mismo Node. Si compila y el dominio sirve una edición anterior, comprueba la fuente de Pages, el entorno `github-pages`, el SHA desplegado y las aprobaciones pendientes a nivel de repositorio. Para revertir una edición posterior, crea un `git revert SHA` y publica la reversión mediante el mismo flujo. Para retirar la primera edición completa, restablece desde Settings la fuente original de Pages en `main` y revierte los commits de la edición, del más reciente al inicial. Estas acciones preservan el historial.
 
