@@ -8,6 +8,106 @@
       951
     ]
   },
+  "arroz-jazmin-royal-umbrella": {
+    "height": 1067,
+    "width": 593,
+    "widths": [
+      360,
+      593
+    ]
+  },
+  "bambu-formatos-estante": {
+    "height": 674,
+    "width": 1120,
+    "widths": [
+      360,
+      640,
+      960,
+      1120
+    ]
+  },
+  "chile-seco-en-segmentos": {
+    "height": 938,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "chiles-frescos-en-tabla": {
+    "height": 748,
+    "width": 894,
+    "widths": [
+      360,
+      640,
+      894
+    ]
+  },
+  "chiles-verdes-xiangjunfu": {
+    "height": 1187,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "doubanjiang-dandan-estante": {
+    "height": 814,
+    "width": 884,
+    "widths": [
+      360,
+      640,
+      884
+    ]
+  },
+  "douchi-pearl-river-bridge": {
+    "height": 1213,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "douchi-primeras-compras": {
+    "height": 1192,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "erjingtiao-seco": {
+    "height": 792,
+    "width": 581,
+    "widths": [
+      360,
+      581
+    ]
+  },
+  "galeria-estante-salsas": {
+    "height": 857,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
+      1200
+    ]
+  },
+  "galeria-primera-cesta": {
+    "height": 911,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
+      1200
+    ]
+  },
   "gong-bao-1": {
     "height": 1275,
     "width": 1019,
@@ -21,8 +121,11 @@
     "height": 1506,
     "width": 1106,
     "widths": [
+      360,
       480,
+      640,
       800,
+      960,
       1106
     ]
   },
@@ -30,9 +133,29 @@
     "height": 1045,
     "width": 1043,
     "widths": [
+      360,
       480,
+      640,
       800,
+      960,
       1043
+    ]
+  },
+  "lameizi-chile-picado": {
+    "height": 1063,
+    "width": 734,
+    "widths": [
+      360,
+      640,
+      734
+    ]
+  },
+  "manojo-de-cebollino": {
+    "height": 1444,
+    "width": 639,
+    "widths": [
+      360,
+      639
     ]
   },
   "mapo-tofu-1": {
@@ -69,6 +192,15 @@
       967
     ]
   },
+  "meigancai-shaoxing": {
+    "height": 1125,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
   "mercado-verduras": {
     "height": 876,
     "width": 1200,
@@ -76,6 +208,34 @@
       480,
       800,
       1200
+    ]
+  },
+  "ocha-encurtidos-estante": {
+    "height": 847,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
+      1200
+    ]
+  },
+  "oreja-de-madera-seca": {
+    "height": 796,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "paquete-fideos-boniato": {
+    "height": 1214,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
     ]
   },
   "salteado-campestre": {
@@ -87,13 +247,53 @@
       1088
     ]
   },
+  "salteado-campestre-16": {
+    "height": 926,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "sarten-acero-carbono": {
+    "height": 1034,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "sarten-inoxidable-induccion": {
+    "height": 741,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
+      1200
+    ]
+  },
   "secreto-ajetes": {
     "height": 714,
     "width": 1200,
     "widths": [
+      360,
       480,
+      640,
       800,
+      960,
       1200
+    ]
+  },
+  "secreto-corte-ajetes": {
+    "height": 845,
+    "width": 928,
+    "widths": [
+      360,
+      640,
+      928
     ]
   },
   "secreto-doble-coccion": {
@@ -126,8 +326,30 @@
     "height": 935,
     "width": 1200,
     "widths": [
+      360,
       480,
+      640,
       800,
+      960,
+      1200
+    ]
+  },
+  "seta-de-cardo-mercado": {
+    "height": 906,
+    "width": 830,
+    "widths": [
+      360,
+      640,
+      830
+    ]
+  },
+  "tabla-primeras-preparaciones": {
+    "height": 888,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
       1200
     ]
   },
@@ -139,6 +361,14 @@
       553
     ]
   },
+  "tallarines-qingtian-etiqueta": {
+    "height": 333,
+    "width": 629,
+    "widths": [
+      360,
+      629
+    ]
+  },
   "tallos-y-condimentos": {
     "height": 1477,
     "width": 1108,
@@ -146,6 +376,69 @@
       480,
       800,
       1108
+    ]
+  },
+  "tofu-vitrina-yongxing": {
+    "height": 684,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "vinagre-negro-hengshun": {
+    "height": 1159,
+    "width": 610,
+    "widths": [
+      360,
+      610
+    ]
+  },
+  "vino-hua-tiao": {
+    "height": 1312,
+    "width": 595,
+    "widths": [
+      360,
+      595
+    ]
+  },
+  "yongxing-cesta": {
+    "height": 971,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "yongxing-salsas-estante": {
+    "height": 711,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
+      1200
+    ]
+  },
+  "yongxing-setas-secas": {
+    "height": 702,
+    "width": 1200,
+    "widths": [
+      360,
+      640,
+      960,
+      1200
+    ]
+  },
+  "zhacai-fishwell": {
+    "height": 962,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
     ]
   }
 }
