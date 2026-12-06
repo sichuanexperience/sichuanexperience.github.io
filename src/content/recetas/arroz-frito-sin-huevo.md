@@ -23,6 +23,10 @@ recipe:
       items: ['180–200 g de arroz cocido y refrigerado como escala inicial', '70–100 g de panceta ya cocida, en dados pequeños', '35–50 g de repollo, 20–30 g de pimiento verde y 25–40 g de cebolla', 'Parte verde de ½–1 cebolleta']
     - group: Sazón
       items: ['5 ml de doubanjiang de Pixian', '5 ml de tianmianjiang', '5 ml de douchi, medido antes de aplastar ligeramente', '2,5 ml de Hua Tiao y hasta 2,5 ml de soja clara', '2,5–5 ml de aceite de oliva inicial, según la grasa de la panceta']
+  miseEnPlace:
+    - "Desgrana el arroz refrigerado y separa los dados de panceta ya cocida."
+    - "Reúne las tres cucharaditas de fermentados. Mide aparte el vino y la soja."
+    - "Corta repollo, pimiento y cebolla. Deja el verde de cebolleta en su propio cuenco."
   steps:
     - Cuece previamente la panceta en agua hasta que quede completamente cocinada y cortable. Si se prepara con antelación, enfría pronto y refrigera. Corta en dados y seca su superficie.
     - Dora los dados en una capa. Recupera el fondo con Hua Tiao, deja evaporar brevemente y retira la carne. Conserva una película de grasa en la sartén.

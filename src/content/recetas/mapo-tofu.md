@@ -24,6 +24,10 @@ recipe:
       items: ['200–240 g de tofu firme, en dados de unos 2 cm', '30–40 g de cerdo picado a cuchillo', '5 ml de doubanjiang, 1–2 láminas de jengibre y ajo opcional', '200–250 ml de agua o caldo sin sal como punto de partida', '5–10 ml de aceite, según la grasa del cerdo']
     - group: Ligazón y acabado
       items: ['Empieza con 2,5 ml de maicena medida por volumen, disuelta en 15 ml de agua fría', 'Una cayena seca y hasta 2,5 ml de pimienta de Sichuan roja, ajustadas a tu gusto', 'Parte verde de cebolleta cruda y un cuenco de arroz blanco']
+  miseEnPlace:
+    - "Templa el tofu cortado en dados y déjalo escurrir. Pica el cerdo fino."
+    - "Divide la cayena y el huajiao machacados. Reserva la cebolleta cruda."
+    - "Prepara el líquido del fondo, la maicena disuelta y el cuenco de arroz aparte."
   steps:
     - Templa el tofu en agua a hervor suave y escúrrelo con cuidado. Calienta brevemente la cayena y la pimienta en un poco de grasa sin quemarlas; machácalas y divide la mezcla en dos.
     - Dora y cocina el cerdo picado. Baja el calor, sofríe el doubanjiang con el jengibre y desglasa con parte del agua para recuperar el fondo.

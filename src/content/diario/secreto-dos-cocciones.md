@@ -9,7 +9,7 @@ status: probado
 evidence: [bitacora, fotografia, fuente-externa]
 sources: [wang-cerdo]
 tags: [cerdo, salteado, variantes, fermentados]
-related: [R1, D1, T2, T4, T5, P3]
+related: [R10, R1, D1, T2, T4, T5, P3]
 hero:
   key: secreto-ajetes
   alt: Secreto de cerdo salteado con ajetes en un plato cuadrado, con arroz en un cuenco aparte.
@@ -55,3 +55,5 @@ Para el <span lang="zh-Hans">回锅肉</span> (<span lang="zh-Latn-pinyin">huíg
 Se repitió la cocción directa con pimiento italiano, chile rojo fresco, ajo y verde de puerro. El cerdo se hizo en dos tandas, se retiró y volvió al final. El pimiento conservó el último crujido antes de pocharse. La carne quedó más blanda y menos tostada que el día 26, con pequeñas apariciones de picante fresco. Al bajar el tostado, el autor percibió mejor el douchi entero.
 
 Freír por separado y reunir al final fue un gesto trasladado del [Gong Bao](/recetas/gong-bao/). En esta prueba siguió siendo una cocción directa de carne cortada en crudo. La cocción en agua es el paso que define el contraste del día 27.
+
+La [ficha del secreto con pimiento y puerro](/recetas/secreto-con-pimiento-y-puerro/#ficha) recoge esta última combinación y da una escala orientativa para repetir las dos tandas.

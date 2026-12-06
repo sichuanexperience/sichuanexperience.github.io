@@ -21,6 +21,10 @@ recipe:
   ingredients:
     - group: Base orientativa
       items: ['80 g de fideo fino de boniato seco y 100 g de cerdo de cabecero', '2,5–5 ml de doubanjiang y hasta 5 ml de chile picado Lameizi, según salinidad', 'Un diente de ajo, unos 5 g de jengibre y 5–6 granos de pimienta de Sichuan verde como punto de partida', 'Cebollino plano, cebolleta fina, agua y un poco de aceite']
+  miseEnPlace:
+    - "Prepara el fideo justo para que conserve margen de cocción en la salsa."
+    - "Pica el cabecero a cuchillo y deja ajo, jengibre y fermentados a mano."
+    - "Pica los dos verdes más finos que la carne y reserva el cuenco entero para el final."
   steps:
     - Prepara el fideo según su envase, dejando margen para que acabe de cocer en el fondo. Corta el cerdo transversalmente y pícalo a cuchillo en granos pequeños.
     - Dora y cocina el cerdo picado. Reduce el calor y sofríe doubanjiang, chile picado, ajo y jengibre. Prueba la salinidad antes de añadir otros condimentos.

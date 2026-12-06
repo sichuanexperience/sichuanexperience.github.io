@@ -41,6 +41,7 @@ const recipe = z.object({
   servings: z.string().optional(),
   basis: z.string(),
   ingredients: z.array(z.object({ group: z.string(), items: z.array(z.string()).min(1) })).min(1),
+  miseEnPlace: z.array(z.string()).default([]),
   steps: z.array(z.string()).min(3),
   note: z.string(),
 });

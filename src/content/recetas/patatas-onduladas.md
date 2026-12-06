@@ -19,6 +19,10 @@ recipe:
       items: ['100 g de lomo o panceta en tiras', 'Un pimiento verde italiano, unas 2 hojas de col china y 40–50 g de brotes', '2 dientes de ajo, una lámina de jengibre y verde de cebolleta', '5 ml de doubanjiang, 5 ml de Hua Tiao y 2,5 ml de soja clara', 'Un poco de aceite de oliva; mostaza encurtida escurrida opcional']
     - group: Acabado
       items: ['1–2 puñados de patatas fritas onduladas de bolsa', '1,25 ml de pimienta de Sichuan medida en grano, tostada ligeramente y machacada']
+  miseEnPlace:
+    - "Corta el cerdo y separa la parte blanca y verde de la col. Escurre los brotes."
+    - "Mide doubanjiang, vino y soja. Si usas mostaza ácida, escúrrela y pícala."
+    - "Deja las patatas listas al lado de la placa para añadirlas después de apagar."
   steps:
     - Dora el cerdo y cocínalo por completo. Baja la potencia y perfuma el aceite con doubanjiang, ajo y jengibre.
     - Incorpora pimiento y parte blanca de la col. Después añade verde de col, brotes y un poco de mostaza encurtida si la usas. Cocina bien los brotes.

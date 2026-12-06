@@ -5,6 +5,7 @@ const paths = [
   ['/', 'Leer la historia del Gong Bao'],
   ['/recetas/gong-bao/', 'Gong Bao en dos tiempos'],
   ['/recetas/mapo-tofu/', 'Mapo tofu, al cuarto intento'],
+  ['/recetas/secreto-con-pimiento-y-puerro/', 'Secreto con pimiento y puerro'],
   ['/tecnicas/tandas-y-almidon/', 'El último minuto empieza'],
   ['/repertorio/', 'Repertorio de casa'],
   ['/ingredientes/', 'Índice de ingredientes'],

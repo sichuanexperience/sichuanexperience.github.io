@@ -22,6 +22,10 @@ recipe:
       items: ['150 g de aguja de cerdo limpia de membranas', '5 ml de Hua Tiao, 5 ml de agua y 1,25 ml de maicena medida por volumen', 'Un pimiento verde italiano, medio rojo y cebolla en juliana', '1–2 dientes de ajo, jengibre, 5 ml de doubanjiang y un poco de aceite']
     - group: Salsa
       items: ['2 cacillos de 50 ml de agua o caldo sin sal', '3,75 ml de soja clara, 2,5 ml de vinagre de arroz y 1,25 ml de azúcar medida por volumen', '2,5 ml de maicena medida por volumen, disuelta en 10 ml de agua fría']
+  miseEnPlace:
+    - "Retira las membranas de la aguja, lamina a contrafibra y marina en frío."
+    - "Deja listos los pimientos, la cebolla y los aromáticos."
+    - "Separa los dos cacillos y mezcla la maicena con agua fría en su propio cuenco."
   steps:
     - Corta la aguja muy fina a contrafibra. Marina en frío con el vino y el agua, después con el almidón y unas gotas de aceite.
     - Dora el cerdo en inoxidable, por tandas si hace falta. Reserva y sofríe lentamente doubanjiang, ajo y jengibre. Añade cebolla y después los pimientos.

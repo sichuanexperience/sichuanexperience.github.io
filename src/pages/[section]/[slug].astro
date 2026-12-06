@@ -58,6 +58,10 @@ const structured = {
       <header class="recipe-card-head"><div><p class="eyebrow">{data.id} · Ficha de cocina</p><h2 id="ficha-titulo">{data.title}</h2></div><button hidden class="print" type="button">Imprimir</button></header>
       {recipe.servings && <p class="recipe-portion">{recipe.servings}</p>}
       <p>{recipe.basis}</p>
+      {recipe.miseEnPlace.length > 0 && <section class="recipe-prep" aria-labelledby="preparar-cuencos">
+        <h3 id="preparar-cuencos">Antes de encender</h3>
+        <ul>{recipe.miseEnPlace.map((item) => <li>{item}</li>)}</ul>
+      </section>}
       <div class="recipe-grid">
         <div><h3>Ingredientes</h3>{recipe.ingredients.map((group) => <section><h4>{group.group}</h4><ul>{group.items.map((item) => <li>{item}</li>)}</ul></section>)}</div>
         <div><h3>Preparación</h3><ol>{recipe.steps.map((step) => <li>{step}</li>)}</ol><p class="recipe-note">{recipe.note}</p></div>

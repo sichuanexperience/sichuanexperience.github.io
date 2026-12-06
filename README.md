@@ -25,6 +25,7 @@ Para una comprobación completa en Chromium, ejecuta `npx playwright install chr
 - Elige un ID estable, un slug, una descripción y referencias relacionadas. Registra por separado la fecha de elaboración cuando se conozca. Mantén la fecha de primera publicación y actualiza la de revisión al cambiar el contenido publicado.
 - Usa como referencia `src/data/editorial.ts` para etiquetas y fuentes. Los enlaces relacionados se resuelven por ID, y las URL de las entradas tienen forma `/seccion/slug/`.
 - Usa notas de alcance para separar cantidades propuestas de medidas históricas. Las fichas admiten raciones opcionales si se conoce la escala. Añade las atribuciones o el contexto al pie de foto.
+- En las fichas, usa `miseEnPlace` para los pocos grupos de preparativos que conviene tener a mano antes de encender. Conserva el enlace `#ficha` cuando amplíes el relato o las secuencias de fotos.
 
 ## Derivados fotográficos
 

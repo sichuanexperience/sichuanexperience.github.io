@@ -92,9 +92,11 @@ test('recetario rápido y secuencia fotográfica', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('link', { name: 'Abrir el recetario' }).click();
   await expect(page.getByRole('heading', { name: 'Repertorio de casa', level: 1 })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Ficha de cocina de Secreto con pimiento y puerro' })).toBeVisible();
   await page.getByRole('link', { name: 'Ficha de cocina de Mapo tofu, al cuarto intento' }).click();
   await expect(page).toHaveURL('/recetas/mapo-tofu/#ficha');
   await expect(page.getByRole('heading', { name: 'Preparación' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Antes de encender' })).toBeVisible();
   await page.getByRole('navigation', { name: 'Secuencias fotográficas' }).getByRole('link', { name: 'Del picado al tofu' }).click();
   await expect(page).toHaveURL('/recetas/mapo-tofu/#mapo-entre-pruebas');
   const sequence = page.getByRole('region', { name: 'Del picado al tofu' });
@@ -103,6 +105,7 @@ test('recetario rápido y secuencia fotográfica', async ({ page }) => {
   await page.emulateMedia({ media: 'print' });
   await expect(sequence).not.toBeVisible();
   await expect(page.getByRole('heading', { name: 'Ingredientes' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Antes de encender' })).toBeVisible();
 });
 
 test('índice de ingredientes y nuevas entradas en Pagefind', async ({ page }) => {

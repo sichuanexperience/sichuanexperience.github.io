@@ -17,14 +17,19 @@ hero:
   alt: Gong Bao de pollo, cacahuetes y aromáticos verdes con arroz blanco en un plato ovalado sobre madera.
   caption: Segunda ejecución, 1 de diciembre. El plato preferido de la primera serie de pruebas.
 recipe:
-  basis: Reconstrucción parcial del 1 de diciembre. Se conserva la secuencia y se marcan las cantidades estimadas o recordadas. El peso total del pollo quedó sin anotar.
+  servings: Una ración de plato único, escala orientativa
+  basis: La reconstrucción del 1 de diciembre conserva las cantidades recordadas. Se proponen 200–220 g de pollo y unos 30 g de cacahuetes para poder repetir el plato. El peso histórico del pollo quedó sin anotar.
   ingredients:
     - group: Pollo y marinado
-      items: ['Pollo de cuarto trasero deshuesado, en dados', 'Agua añadida poco a poco, estimada en el 7–8 % del peso del pollo', '10 ml de Hua Tiao, soja oscura para color y maicena, estas dos últimas sin dosis registrada']
+      items: ['200–220 g orientativos de contramuslo deshuesado, en dados', '14–18 ml de agua como guía para esa ración, a partir de la estimación histórica del 7–8 % del peso del pollo', '10 ml de Hua Tiao, soja oscura para color y maicena, estas dos últimas sin dosis registrada']
     - group: Salsa reconstruida
       items: ['15 ml de Hua Tiao y unos 7,5 ml de vinagre negro Hengshun', 'Posiblemente unos 3 g de azúcar; un poco de soja clara, glutamato y almidón de dosis sin confirmar']
     - group: Aroma y acabado
-      items: ['Chile seco Erjingtiao en segmentos grandes y pimienta de Sichuan moderada', 'Ajo, jengibre, cebollino y un poco de parte blanca de puerro', 'Cacahuetes fritos y aceite para freír el pollo']
+      items: ['Chile seco Erjingtiao en segmentos grandes y pimienta de Sichuan moderada', 'Ajo, jengibre, cebollino y un poco de parte blanca de puerro', 'Unos 30 g orientativos de cacahuetes fritos y aceite para freír el pollo']
+  miseEnPlace:
+    - "Corta el pollo y prepara el marinado antes de calentar el aceite."
+    - "Corta el chile en segmentos y mide en un cuenco aparte el agridulce."
+    - "Prepara los aromáticos y guarda los cacahuetes en un cuenco para el último momento."
   steps:
     - Haz incisiones superficiales en dos direcciones y corta el pollo en dados. Trabaja el vino, la soja y el agua poco a poco, hasta que el cuenco quede sin líquido libre. Incorpora maicena.
     - Mide la salsa por separado. Prepara los segmentos de chile, retira las semillas sueltas y reúne los aromáticos. Deja los cacahuetes aparte.
@@ -49,7 +54,7 @@ visuals:
 
 ## Lo que cambió en veinticuatro horas
 
-El 30 de noviembre el pollo ya salió jugoso. El ajo y el jengibre se entendían dentro de un agridulce delicado, con un aroma tostado que invitaba a seguir comiendo. Los fragmentos pequeños de chile daban ráfagas intensas al morderlos y el efecto de la pimienta de Sichuan ocupaba demasiado espacio.
+El 30 de noviembre el pollo ya salió jugoso. El ajo y el jengibre se entendían dentro de un agridulce delicado, con un aroma tostado que invitaba a seguir comiendo. Al reunir pollo, ajo y jengibre en la primera prueba, el aroma le recordó al autor a un pollo al ajillo. Esa impresión fue cediendo con la salsa. Los fragmentos pequeños de chile daban ráfagas intensas al morderlos y el efecto de la pimienta de Sichuan ocupaba demasiado espacio.
 
 Al día siguiente se cortaron los chiles con tijera en segmentos mayores. Se moderó el huajiao y se desarrolló un poco más el tostado del chile. El pollo recibió incisiones antes de cortarlo y agua progresivamente antes de la maicena. La fritura se hizo por tandas y se acortó la reunión final con la salsa. Los cacahuetes entraron en el último instante.
 

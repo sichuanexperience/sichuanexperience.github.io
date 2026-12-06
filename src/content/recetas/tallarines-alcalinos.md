@@ -24,6 +24,10 @@ recipe:
       items: ['100 g de tallarines alcalinos secos', '2,5 ml de aceite y 2,5 ml de soja oscura para el fideo escurrido', '5 ml de doubanjiang, 40 g de col china y 30 g de brotes', 'Un diente pequeño de ajo, una lámina de jengibre y verde de cebolleta', 'Aceite de oliva para saltear y 1,25 ml de aceite de sésamo al terminar']
     - group: Salsa de referencia
       items: ['5 ml de soja clara', '2,5 ml de tianmianjiang', '1,25 ml de vinagre de arroz claro']
+  miseEnPlace:
+    - "Deja el lomo marinado en la nevera y calienta el agua de los tallarines."
+    - "Corta col, jengibre y ajo. Escurre los brotes y reserva el verde."
+    - "Premezcla la salsa final y mide aparte el aceite y la soja oscura de la pasta."
   steps:
     - Trabaja el lomo con las sojas, el vino y la pimienta. Cuando absorba el agua añadida, incorpora la maicena y termina con el aceite. Reposa unos 20 minutos en nevera.
     - Cuece la pasta según el paquete, probando antes del final para dejar margen al salteado. Escurre bien. Mezcla aún caliente con el aceite y la soja oscura y separa con palillos.

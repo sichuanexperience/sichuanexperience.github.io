@@ -16,7 +16,7 @@ hero:
   caption: Fideos de boniato comprados el 29 de noviembre y llevados al salteado del 5 de diciembre.
 visuals:
   - id: texturas-de-despensa
-    title: Dos texturas por ensayar
+    title: Dos texturas para el próximo Yuxiang
     photos:
       - key: oreja-de-madera-seca
         alt: Bolsas transparentes de oreja de madera seca sobre una balda.
@@ -34,4 +34,4 @@ En los [tallarines alcalinos](/recetas/tallarines-alcalinos/) la señal buscada 
 
 <h2 id="oreja-y-bambu">Poner a prueba dos crujidos</h2>
 
-El bambú y la oreja de madera esperan el siguiente ensayo de [Yuxiang](/diario/proximos-ensayos/). El bambú en tiras y un nabo fresco cortado en juliana permitirían comparar dos vegetales con un gesto de corte similar. La oreja de madera aportaría otra textura dentro del mismo plato. Por eso interesa mantener la seta y el resto de la salsa iguales en esa comparación. El archivo conserva la compra y las fotos de tienda. El resultado del plato queda por registrar.
+De las primeras compras asiáticas, el autor recuerda sobre todo el mordisco elástico de la oreja de madera. El bambú y esa seta esperan el siguiente ensayo de [Yuxiang](/diario/proximos-ensayos/). El bambú en tiras y un nabo fresco cortado en juliana permitirían comparar dos vegetales con un gesto de corte similar. La oreja de madera aportaría otra textura dentro del mismo plato. Por eso interesa mantener la seta y el resto de la salsa iguales en esa comparación. El archivo conserva la compra y las fotos de tienda. El resultado del plato queda por registrar.

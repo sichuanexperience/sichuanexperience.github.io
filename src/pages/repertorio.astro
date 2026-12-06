@@ -4,7 +4,7 @@ import EntryList from '../components/EntryList.astro';
 import { entries, repertorio, selection, urlFor } from '../data/editorial';
 const all = await entries();
 const favorites = selection(all, repertorio);
-const other = selection(all, ['R3', 'R5', 'R8']);
+const other = selection(all, ['R10', 'R3', 'R5', 'R8']);
 ---
 <Site pageTitle="Repertorio de casa" summary="Accede directamente a las fichas del arroz frito, los tallarines alcalinos, el mapo tofu y el Gong Bao, además de las adaptaciones y pruebas.">
   <div class="frame index-page" data-pagefind-ignore>
@@ -16,7 +16,10 @@ const other = selection(all, ['R3', 'R5', 'R8']);
     <EntryList items={favorites} withPhoto recipeJump />
     <section class="index-subsection" aria-labelledby="otras-recetas">
       <h2 id="otras-recetas">Adaptaciones y primeras pruebas</h2>
-      <ul class="index-links" role="list">{other.map((entry) => <li><a href={urlFor(entry)}>{entry.data.title}</a></li>)}</ul>
+      <ul class="compact-recipes" role="list">{other.map((entry) => <li>
+        <a href={urlFor(entry)}>{entry.data.title}</a>
+        <a class="text-link" href={`${urlFor(entry)}#ficha`} aria-label={`Ficha de cocina de ${entry.data.title}`}>Ficha <span aria-hidden="true">↗</span></a>
+      </li>)}</ul>
     </section>
   </div>
 </Site>

@@ -19,7 +19,7 @@ hero:
 
 ## Primero, el grano solo
 
-El arroz largo de supermercado ya tenía un sitio estable en la arrocera. Había servido para separar el arroz del mapo y para aprender a freírlo con tres fermentados. Cuando entró un kilo de Royal Umbrella, la primera comparación se hizo en blanco y sin sal. El autor anotó un grano de forma regular, blanco uniforme, sabor sutil y textura homogénea. El tamaño del paquete permitió conocerlo así antes de comprar un formato mayor.
+El arroz largo de supermercado ya tenía un sitio estable en la arrocera. Había servido para separar el arroz del mapo y para aprender a freírlo con tres fermentados. Cuando entró un kilo de Royal Umbrella, la primera comparación se hizo en blanco y sin sal. El autor anotó un grano de forma regular, blanco uniforme, sabor sutil y textura homogénea. El tamaño del paquete permitió conocerlo antes de plantearse un formato mayor. El primer Gong Bao, la noche del 30 de noviembre, se sirvió con ese jazmín sin sal. Su grano regular acompañó un agridulce todavía delicado.
 
 Ese primer resultado importa también para el servicio. En el [mapo tofu](/recetas/mapo-tofu/) el arroz acompaña desde su propio cuenco. El grano puede estar más tierno que el que se reserva para [freír](/recetas/arroz-frito-sin-huevo/), porque allí tendrá que aguantar la espátula y desprenderse en la película de grasa.
 
