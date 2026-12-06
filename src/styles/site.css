@@ -132,6 +132,8 @@ figure { margin: 0; }
 .prose table { width: 100%; border-collapse: collapse; margin-block: 1.5rem 2rem; font-size: .92rem; line-height: 1.52; overflow-wrap: anywhere; }
 .prose th, .prose td { padding: .7rem .75rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .prose th { background: var(--pale); }
+.table-scroll { overflow-x: auto; margin-block: 1.5rem 2rem; }
+.table-scroll table { min-width: 34rem; margin-block: 0; overflow-wrap: normal; }
 .article-despensa .prose table th, .article-despensa .prose table td { padding-block: .85rem; }
 .article-tecnicas .prose h2 { border-top: 1px solid var(--line); padding-top: .65em; color: var(--chile-deep); }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 1.25rem; margin-block: 2.65rem; max-width: 1050px; }

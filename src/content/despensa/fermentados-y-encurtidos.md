@@ -18,11 +18,15 @@ hero:
 
 ## Tres maneras de dar fondo
 
+<div class="table-scroll" role="region" aria-label="Comparativa de fermentados" tabindex="0">
+
 | Ingrediente | Papel en casa | Estado de comparación |
 | --- | --- | --- |
 | Doubanjiang de Pixian <span lang="zh-Hans">郫县豆瓣</span> | Da el aceite rojo y el cuerpo fermentado al arroz y al mapo tofu. | Juan Cheng Pai se usó en la serie inicial. Dandan con aceite rojo se compró el 5 de diciembre. La comparación sensorial queda pendiente. |
 | Tianmianjiang <span lang="zh-Hans">甜面酱</span> | Redondea la salsa de los tallarines. En R1 acompaña a las otras dos pastas y en la salsa melosa se combina con ostras. | La versión Shinho era una favorita del autor. Media cucharadita bastó en la salsa de R2. |
 | Douchi <span lang="zh-Hans">豆豉</span> | Ligero golpe de soja fermentada, aplastada en el arroz y entera en el secreto. | El formato Yangjiang de Pearl River Bridge se compró en diciembre. Se conserva como comparación pendiente. |
+
+</div>
 
 La pasta de Pixian está inscrita en el acuerdo de indicaciones geográficas China–UE. La documentación describe habas, chiles rojos y un proceso de fermentación. Las recetas de esta edición citan los envases empleados con el detalle respaldado por la compra y el relato.
 

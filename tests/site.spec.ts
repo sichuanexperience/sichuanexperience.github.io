@@ -25,6 +25,13 @@ for (const width of [360, 768, 1440]) {
         expect(cover).not.toBeNull();
         expect(cover!.width / cover!.height).toBeGreaterThan(0.9);
       }
+      if (name === 'despensa' && width === 360) {
+        const comparison = page.getByRole('region', { name: 'Comparativa de fermentados' });
+        await expect(comparison.getByRole('table')).toBeVisible();
+        expect(await comparison.evaluate((region) => region.scrollWidth > region.clientWidth)).toBe(true);
+        await comparison.focus();
+        await expect(comparison).toBeFocused();
+      }
       await page.getByRole('contentinfo').scrollIntoViewIfNeeded();
       for (const img of await page.locator('img').all()) {
         await img.scrollIntoViewIfNeeded();

@@ -23,11 +23,15 @@ En esa compra también figuraron bambú en tiras, oreja de madera, fideos finos 
 
 ## Lo que quedó registrado
 
+<div class="table-scroll" role="region" aria-label="Compras de noviembre y diciembre" tabindex="0">
+
 | Fecha | Comercio | Observación de compra |
 | --- | --- | --- |
 | 29 de noviembre de 2026 | Galería Mundial | Arroz jazmín Royal Umbrella de 1 kg, 2,75 €. Vinagre negro Hengshun y bambú en tiras. |
 | 5 de diciembre de 2026 | Yongxing | Dandan de 1,1 kg, 3,40 €. Douchi Yangjiang de 250 g, 1,85 €. Zhacai Fishwell, 0,60 €. |
 | 5 de diciembre de 2026 | Yongxing | Tofu blando y shimeji marrón para comparaciones posteriores. |
+
+</div>
 
 Los precios corresponden a esas compras. Los formatos, las etiquetas y la existencia en tienda pueden cambiar.
 
