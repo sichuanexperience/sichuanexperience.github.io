@@ -1,0 +1,41 @@
+<dialog id="foto-ampliada" class="photo-viewer" aria-label="Fotografía ampliada" data-pagefind-ignore>
+  <div class="photo-viewer-actions">
+    <form method="dialog"><button type="submit" autofocus>Cerrar <span aria-hidden="true">×</span></button></form>
+  </div>
+  <figure class="photo-viewer-content"></figure>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#foto-ampliada');
+  const figure = dialog?.querySelector<HTMLElement>('.photo-viewer-content');
+
+  if (dialog && figure && typeof dialog.showModal === 'function') {
+    let trigger: HTMLAnchorElement | undefined;
+
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-photo-detail]')) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', (event) => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const thumbnail = link.closest('figure')?.querySelector('img');
+        if (!thumbnail) return;
+
+        event.preventDefault();
+        trigger = link;
+        const image = new Image();
+        image.width = Number(thumbnail.getAttribute('width'));
+        image.height = Number(thumbnail.getAttribute('height'));
+        image.alt = thumbnail.alt;
+        image.src = link.href;
+        const caption = document.createElement('figcaption');
+        caption.textContent = link.dataset.caption ?? '';
+        figure.replaceChildren(image, caption);
+        dialog.showModal();
+      });
+    }
+
+    dialog.addEventListener('close', () => {
+      figure.replaceChildren();
+      trigger?.focus();
+    });
+  }
+</script>

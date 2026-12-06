@@ -5,9 +5,10 @@ interface Props {
   eager?: boolean;
   sizes?: string;
   caption?: boolean;
+  inspect?: boolean;
   class?: string;
 }
-const { photo, eager = false, sizes = '(max-width: 760px) 100vw, 820px', caption = true, class: className } = Astro.props;
+const { photo, eager = false, sizes = '(max-width: 760px) 100vw, 820px', caption = true, inspect = false, class: className } = Astro.props;
 const data = photos[photo.key as keyof typeof photos];
 if (!data) throw new Error(`Fotografía sin registrar: ${photo.key}`);
 const photoUrl = (width: number) => `/images/${photo.key}-${width}.webp`;
@@ -16,5 +17,9 @@ const photoUrl = (width: number) => `/images/${photo.key}-${width}.webp`;
   <img src={photoUrl(data.width)} srcset={data.widths.map((width) => `${photoUrl(width)} ${width}w`).join(', ')}
     {sizes} width={data.width} height={data.height} alt={photo.alt} loading={eager ? 'eager' : 'lazy'}
     fetchpriority={eager ? 'high' : 'auto'} decoding="async" />
-  {caption && <figcaption>{photo.label && <strong>{photo.label}</strong>}{photo.caption}</figcaption>}
+  {caption && <figcaption>
+    {photo.label && <strong>{photo.label}</strong>}{photo.caption}
+    {inspect && <a class="photo-detail" href={photoUrl(data.width)} data-photo-detail data-caption={photo.caption}
+       aria-label={`Ampliar foto: ${photo.alt}`} data-pagefind-ignore>Ampliar foto <span aria-hidden="true">↗</span></a>}
+  </figcaption>}
 </figure>

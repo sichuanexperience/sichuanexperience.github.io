@@ -121,3 +121,41 @@ test('índice de ingredientes y nuevas entradas en Pagefind', async ({ page }) =
   await page.getByRole('link', { name: 'Una cesta pequeña en Yongxing', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Formatos que merece la pena comparar' })).toBeVisible();
 });
+
+test('ampliación de una etiqueta y retorno del foco', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 900 });
+  await page.goto('/despensa/chiles-secos-y-encurtidos/#chiles-comparados');
+  const picture = page.getByRole('link', { name: /Ampliar foto: Tarro de tapa amarilla/ });
+  const dialog = page.getByRole('dialog', { name: 'Fotografía ampliada' });
+  await expect(dialog).not.toBeVisible();
+  await picture.focus();
+  await page.keyboard.press('Enter');
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole('button', { name: 'Cerrar' })).toBeFocused();
+  const img = dialog.getByRole('img', { name: /Tarro de tapa amarilla/ });
+  await expect.poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+  await expect(dialog).toContainText('Lameizi de Hunan');
+  const audit = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+  expect(audit.violations).toEqual([]);
+  if (process.env.SICHUAN_QA_DIR) {
+    await page.screenshot({ path: `${process.env.SICHUAN_QA_DIR}/visor-360.png` });
+  }
+  await page.keyboard.press('Escape');
+  await expect(dialog).not.toBeVisible();
+  await expect(picture).toBeFocused();
+});
+
+test('el enlace a la foto completa también funciona sin JavaScript', async ({ browser }) => {
+  const page = await browser.newPage({ javaScriptEnabled: false });
+  try {
+    await page.goto('/despensa/chiles-secos-y-encurtidos/');
+    const picture = page.getByRole('link', { name: /Ampliar foto: Tarro de tapa amarilla/ });
+    const url = await picture.getAttribute('href');
+    expect(url).toMatch(/^\/images\/lameizi-chile-picado-[0-9]+\.webp$/);
+    const response = await page.request.get(url!);
+    expect(response.ok()).toBe(true);
+    expect(response.headers()['content-type']).toContain('image/webp');
+  } finally {
+    await page.close();
+  }
+});

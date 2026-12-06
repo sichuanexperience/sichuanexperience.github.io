@@ -55,6 +55,8 @@ python3 scripts/prepare-photos.py /ruta/privada/originales /ruta/privada/selecci
 
 El script escribe WebP sin metadatos y actualiza `src/data/photos.json`. Usa claves nuevas para recursos nuevos y actualiza sus referencias y derivados si cambias la selección. Los derivados sin registro o las referencias sin archivo fallan en la validación. Compara los ajustes con el original, revisa el resultado en contexto y añade alt y pie en la entrada. Guarda selección y manifiesto fuera de Git.
 
+La selección admite `midtones` para recuperar tonos medios, `denoise` como fracción de mezcla, `perspective` con las cuatro esquinas del plano recortado y `clean` para copiar puntos diminutos de una superficie desde la misma toma. Comprueba los textos de origen y los límites del ajuste antes de exportar. Los enlaces **Ampliar foto** muestran el derivado mayor únicamente cuando el lector lo solicita.
+
 ## Publicación y reversión
 
 1. Revisa [AGENTS.md](AGENTS.md), compila, ejecuta ambas suites, inspecciona el conjunto previsto y valida el staging con `node scripts/verify.mjs --stage`.

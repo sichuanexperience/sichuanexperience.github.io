@@ -209,6 +209,15 @@ figure { margin: 0; }
 .visual-frames img { width: 100%; aspect-ratio: 1.31; object-fit: cover; }
 .visual-frames .photo-complete img, .visual-frames-vitrina img { object-fit: contain; background: var(--pale); }
 .photo figcaption strong { display: block; color: var(--chile-deep); margin-bottom: .22rem; }
+.photo-detail { display: block; width: fit-content; margin-top: .35rem; padding-block: .2rem; font-weight: 720; }
+.photo-viewer { width: min(94vw, 1000px); max-height: 94dvh; border: 1px solid var(--line); padding: 0 .85rem .85rem; color: var(--ink); background: var(--paper); }
+.photo-viewer::backdrop { background: rgb(40 34 28 / .82); }
+.photo-viewer-actions { display: flex; justify-content: flex-end; position: sticky; top: 0; background: var(--paper); padding: .4rem 0; }
+.photo-viewer button { background: transparent; border: 1px solid var(--line); color: var(--ink); padding: .42rem .68rem; min-height: 42px; }
+.photo-viewer button span { margin-left: .25rem; }
+.photo-viewer img { width: auto; margin-inline: auto; max-height: 71dvh; object-fit: contain; }
+.photo-viewer figcaption { margin-top: .55rem; max-width: 64ch; margin-inline: auto; color: var(--soft); font-size: .88rem; }
+body:has(.photo-viewer[open]) { overflow: hidden; }
 .article-visual .photo-complete img { aspect-ratio: auto; max-height: 490px; object-fit: contain; background: var(--pale); }
 .article-visual .photo-complete figcaption { background: var(--pale); padding-inline: .8rem; }
 .prose.observation { background: var(--olive); padding: 1rem 1.35rem; margin-top: 1.7rem; }
@@ -275,7 +284,7 @@ figure { margin: 0; }
 }
 @media (max-width: 440px) {
   .masthead-top { justify-content: flex-start; }
-  .site-nav { justify-content: flex-start; gap: 0 .9rem; }
+  .site-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 .65rem; justify-items: start; }
   .site-nav a { font-size: .82rem; }
   .hero h1 { line-height: .9; }
   .feature-secondary p:last-child { font-size: .87rem; line-height: 1.4; }
@@ -287,7 +296,7 @@ figure { margin: 0; }
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
 @media print {
-  .masthead, .footer, .skip, .related, .print, .tag-list { display: none !important; }
+  .masthead, .footer, .skip, .related, .print, .tag-list, .photo-detail, .photo-viewer { display: none !important; }
   body:has(.recipe-card) :is(.article-head, .article-visual, .gallery, .visual-sequence) { display: none !important; }
   body:has(.recipe-card) .prose { display: none; }
   .recipe-card { width: 100%; padding: 0; margin: 0; background: #fff; color: #000; }

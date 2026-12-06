@@ -11,6 +11,7 @@ const paths = [
   ['/ingredientes/', 'Índice de ingredientes'],
   ['/compras/', 'Una cesta pequeña en Yongxing'],
   ['/tecnicas/agua-en-el-marinado/', 'El agua antes de la maicena'],
+  ['/despensa/chiles-secos-y-encurtidos/', 'id="foto-ampliada"'],
   ['/images/gong-bao-2-800.webp', 'image/webp'],
   ['/images/yongxing-cesta-640.webp', 'image/webp'],
   ['/rss.xml', '<rss'],
