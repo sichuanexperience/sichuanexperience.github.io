@@ -1,0 +1,39 @@
+---
+id: P1
+slug: fermentados-y-encurtidos
+title: Fermentados, chiles y el fondo de la sartén
+description: Una guía funcional de las pastas, granos y encurtidos que entraron en la despensa y de las comparaciones aún pendientes.
+publishedAt: '2026-12-06'
+updatedAt: '2026-12-06'
+status: documentado
+evidence: [bitacora, fotografia, etiqueta, fuente-externa]
+tags: [fermentados, chile, pimienta-sichuan, mercado]
+related: [P2, R1, R4, T2, D3]
+sources: [pixian-ig, pixian-elaboracion]
+hero:
+  key: tallos-y-condimentos
+  alt: Tallos de ajo, bandeja de setas, un paquete de arroz y varios tarros sobre una superficie verde.
+  caption: Parte de la compra del 4 de diciembre. Los tallos de ajo y la seta de cardo entraron esa noche en la misma sartén.
+---
+
+## Tres maneras de dar fondo
+
+| Ingrediente | Papel en casa | Estado de comparación |
+| --- | --- | --- |
+| Doubanjiang de Pixian <span lang="zh-Hans">郫县豆瓣</span> | Da el aceite rojo y el cuerpo fermentado al arroz y al mapo tofu. | Juan Cheng Pai se usó en la serie inicial. Dandan con aceite rojo se compró el 5 de diciembre. La comparación sensorial queda pendiente. |
+| Tianmianjiang <span lang="zh-Hans">甜面酱</span> | Redondea la salsa de los tallarines. En R1 acompaña a las otras dos pastas y en la salsa melosa se combina con ostras. | La versión Shinho era una favorita del autor. Media cucharadita bastó en la salsa de R2. |
+| Douchi <span lang="zh-Hans">豆豉</span> | Ligero golpe de soja fermentada, aplastada en el arroz y entera en el secreto. | El formato Yangjiang de Pearl River Bridge se compró en diciembre. Se conserva como comparación pendiente. |
+
+La pasta de Pixian está inscrita en el acuerdo de indicaciones geográficas China–UE. La documentación describe habas, chiles rojos y un proceso de fermentación. Las recetas de esta edición citan los envases empleados con el detalle respaldado por la compra y el relato.
+
+## El lenguaje del chile y la pimienta
+
+El Erjingtiao seco (<span lang="zh-Hans">二荆条</span>) se cortó en segmentos en el [Gong Bao](/recetas/gong-bao/). En R8 se empleó Lameizi, chile picado salado de Hunan, con un aroma que modificó el plato. O-Cha entró en la compra como encurtido tailandés. Los chiles verdes fotografiados se identifican a través de sus etiquetas, con ingredientes y acidulantes cuando figuran.
+
+En la cata doméstica, el huajiao verde evocó hoja de cítrico y pino, y el rojo recordó a cáscara de mandarina. La sensación *má* fue parecida para el autor. Habría que igualar las dosis para comparar intensidad.
+
+## Verduras que piden una decisión
+
+El meigancai de Shaoxing del archivo declara mostaza y sal. El zhacai de Chongqing es otro producto y aparece también como compra documental. El yacai de Yibin sigue en la lista. Su papel en las judías de [R9](/diario/proximos-ensayos/) se estudiará por separado para ver cuánto cambia el fondo.
+
+Para contrastar un condimento, conviene anotar marca y variante, dosis por ración y salinidad del resto de salsas. Probar en la misma técnica da más información que añadir un bote a un salteado improvisado.

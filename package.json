@@ -1,0 +1,33 @@
+{
+  "name": "sichuan-experience",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.23.4" },
+  "packageManager": "npm@11.16.0",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro build && npm run index",
+    "index": "pagefind --site dist --exclude-selectors 'nav, footer, [data-search-exclude]'",
+    "preview": "astro preview",
+    "test": "node scripts/verify.mjs",
+    "test:browser": "playwright test",
+    "verify:publication": "node scripts/verify-publication.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.7",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "cheerio": "1.2.0",
+    "pagefind": "1.6.0",
+    "typescript": "6.0.3"
+  }
+}

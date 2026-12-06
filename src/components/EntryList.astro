@@ -1,0 +1,19 @@
+---
+import { sections, urlFor, statuses, type Entry } from '../data/editorial';
+import Photo from './Photo.astro';
+interface Props { items: Entry[]; showCategory?: boolean; withPhoto?: boolean; }
+const { items, showCategory = false, withPhoto = false } = Astro.props;
+---
+<ul class="entry-list" role="list">
+  {items.map((entry) => (
+    <li class:list={{ 'entry-line': true, 'with-photo': withPhoto && entry.data.hero }}>
+      {withPhoto && entry.data.hero && <Photo photo={entry.data.hero} caption={false} sizes="(max-width: 640px) 105px, 185px" />}
+      <div>
+        <p class="eyebrow">{showCategory ? sections[entry.collection].name : entry.collection === 'recetas' ? `${entry.data.id} · ${statuses[entry.data.status]}` : statuses[entry.data.status]}</p>
+        <h2><a href={urlFor(entry)}>{entry.data.title}</a></h2>
+        <p>{entry.data.description}</p>
+      </div>
+      <a class="list-arrow" tabindex="-1" aria-hidden="true" href={urlFor(entry)}>↗</a>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,20 @@
+---
+import Site from '../layouts/Site.astro';
+import { sources } from '../data/editorial';
+const groups = [
+  { title: 'Cocina y demostraciones', items: Object.values(sources).slice(0, 6) },
+  { title: 'Seguridad alimentaria', items: Object.values(sources).slice(6, 9) },
+  { title: 'Ingredientes y procedencia', items: Object.values(sources).slice(9) },
+];
+---
+<Site pageTitle="Fuentes" summary="Referencias de Wang Gang, organismos de seguridad alimentaria y documentación china sobre el doubanjiang de Pixian.">
+  <article class="prose stand-alone" data-pagefind-body>
+    <h1>Fuentes</h1>
+    <p class="dek">Cocineros y documentos que se citan al observar un gesto, verificar una procedencia o comprobar cómo se conserva un alimento.</p>
+    {groups.map((group) => <section><h2>{group.title}</h2><ul class="source-list">{group.items.map((item) => (
+      <li><a href={item.url} hreflang={item.lang}>{item.title}</a><p>{item.note}</p></li>
+    ))}</ul></section>)}
+    <h2>Compras de la bitácora</h2>
+    <p>Galería Mundial y Yongxing aparecen como referencias de aprovisionamiento histórico de Zaragoza. Las fechas, formatos y precios recogidos se pueden consultar en <a href="/despensa/mercados-y-arroz/">La cesta entre dos cocinas</a>.</p>
+  </article>
+</Site>

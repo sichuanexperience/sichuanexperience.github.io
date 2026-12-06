@@ -1,0 +1,34 @@
+---
+import Site from '../layouts/Site.astro';
+const terms = [
+  { name: 'Chénpí', han: '陈皮', meaning: 'Piel de mandarina envejecida usada como aromático. Su estudio quedó para una próxima serie de ensayos.', link: '/diario/proximos-ensayos/' },
+  { name: 'Dāokǒu làjiāo', han: '刀口辣椒', meaning: 'Chile seco y huajiao calentados y después picados. En R4 se reparten entre la ligazón y el plato servido.', link: '/recetas/mapo-tofu/' },
+  { name: 'Dòubànjiàng', han: '豆瓣酱', meaning: 'Pasta fermentada de habas. La versión picante de Pixian aporta chile, sal y profundidad al sofrito.', link: '/despensa/fermentados-y-encurtidos/' },
+  { name: 'Dòuchǐ', han: '豆豉', meaning: 'Soja negra fermentada. Aplastada se integra en el arroz; entera aparece como acento entre bocados.', link: '/recetas/arroz-frito-sin-huevo/' },
+  { name: 'Èrjīngtiáo', han: '二荆条', meaning: 'Chile usado seco, en segmentos, en las pruebas de Gong Bao.', link: '/recetas/gong-bao/' },
+  { name: 'Huājiāo', han: '花椒', meaning: 'Pimienta de Sichuan, aromática y responsable del efecto de hormigueo llamado má.', link: '/despensa/fermentados-y-encurtidos/' },
+  { name: 'Huátiāo', han: '花雕酒', meaning: 'Vino Hua Tiao, usado en el marinado o para recuperar un fondo adherido a la sartén.', link: '/despensa/mercados-y-arroz/' },
+  { name: 'Huáyóu', han: '滑油', meaning: 'Paso breve de un ingrediente por aceite caliente. Sirve de referencia para organizar la fritura por tandas.', link: '/tecnicas/tandas-y-almidon/' },
+  { name: 'Huíguōròu', han: '回锅肉', meaning: 'Cerdo doblemente cocinado. En la prueba doméstica se coció en agua, se laminó y volvió al calor en la sartén.', link: '/diario/secreto-dos-cocciones/' },
+  { name: 'Málà', han: '麻辣', meaning: 'Convivencia del efecto má de la pimienta de Sichuan y el calor là del chile.', link: '/recetas/mapo-tofu/' },
+  { name: 'Méigāncài', han: '梅干菜', meaning: 'Verdura conservada y seca. La de Shaoxing comprada para los ensayos declara mostaza y sal.', link: '/despensa/fermentados-y-encurtidos/' },
+  { name: 'Shàngjiāng', han: '上浆', meaning: 'Recubrimiento previo de un ingrediente mediante un marinado con almidón.', link: '/tecnicas/tandas-y-almidon/' },
+  { name: 'Tiánmiànjiàng', han: '甜面酱', meaning: 'Pasta dulce de trigo fermentado. En esta cocina redondea tallarines, arroz y salsas.', link: '/despensa/fermentados-y-encurtidos/' },
+  { name: 'Yácài', han: '芽菜', meaning: 'Verdura conservada asociada a Yibin, que sigue pendiente de compra y ensayo en esta bitácora.', link: '/diario/proximos-ensayos/' },
+  { name: 'Yánjiānròu', han: '盐煎肉', meaning: 'Cerdo salteado desde crudo y sazonado en sartén. Se probó con secreto, ajetes y tres fermentados.', link: '/diario/secreto-dos-cocciones/' },
+  { name: 'Zhàcài', han: '榨菜', meaning: 'Tallo engrosado de mostaza conservado, asociado a Chongqing. Tiene usos y textura propios.', link: '/despensa/fermentados-y-encurtidos/' },
+].sort((a, b) => a.name.localeCompare(b.name, 'es'));
+const initial = (name: string) => name[0].toUpperCase();
+const letters = [...new Set(terms.map(({ name }) => initial(name)))];
+---
+<Site pageTitle="Glosario" summary="Términos de la cocina de Sichuan en pinyin y caracteres chinos, con enlaces a su uso en recetas y técnicas de la bitácora.">
+  <div class="frame index-page" data-pagefind-body>
+    <header class="index-header"><h1>Glosario</h1><p>Ingredientes, sabores y gestos de cocina, a mano en orden alfabético.</p></header>
+    <nav class="tag-list" aria-label="Iniciales del glosario">{letters.map((letter) => <a href={`#letra-${letter}`}>{letter}</a>)}</nav>
+    <div class="glossary">
+      {letters.map((letter) => <section id={`letra-${letter}`}><h2>{letter}</h2><dl class="terms">{terms.filter((term) => initial(term.name) === letter).map((term) => (
+        <><dt><span lang="zh-Latn-pinyin">{term.name}</span> <span lang="zh-Hans">{term.han}</span></dt><dd>{term.meaning} <a href={term.link} aria-label={`Leer sobre ${term.name}`}>En la bitácora <span aria-hidden="true">↗</span></a></dd></>
+      ))}</dl></section>)}
+    </div>
+  </div>
+</Site>

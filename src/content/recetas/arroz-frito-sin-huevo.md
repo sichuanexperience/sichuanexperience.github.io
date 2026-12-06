@@ -1,0 +1,45 @@
+---
+id: R1
+slug: arroz-frito-sin-huevo
+title: Arroz frito sin huevo
+description: Panceta cocida y dorada, tres fermentados a partes iguales y dos vueltas de sartén para conservar el grano suelto.
+publishedAt: '2026-12-06'
+updatedAt: '2026-12-06'
+status: referencia
+evidence: [bitacora, fotografia, fuente-externa]
+tags: [arroz, cerdo, fermentados, induccion]
+related: [D1, D2, T1, P1, F1]
+sources: [chuka-arroz, nhs-arroz, aesan-arroz]
+chinese: { hanzi: 回锅肉炒饭, pinyin: Huíguōròu chǎofàn }
+hero:
+  key: arroz-frito-v2
+  alt: Arroz frito de color tostado en un plato blanco, con verduras verdes y dos palillos apoyados en el borde.
+  caption: Arroz frito del 9 de noviembre. La fecha y el aspecto permiten vincular la toma a la serie R1; la variante concreta sigue sin confirmarse.
+recipe:
+  servings: Una ración abundante
+  basis: Los 5 ml de cada fermentado definen la referencia. Los rangos de arroz, carne y verduras son una escala de trabajo, separada del peso histórico de las últimas repeticiones.
+  ingredients:
+    - group: Arroz y panceta
+      items: ['180–200 g de arroz cocido y refrigerado como escala inicial', '70–100 g de panceta ya cocida, en dados pequeños', '35–50 g de repollo, 20–30 g de pimiento verde y 25–40 g de cebolla', 'Parte verde de ½–1 cebolleta']
+    - group: Sazón
+      items: ['5 ml de doubanjiang de Pixian', '5 ml de tianmianjiang', '5 ml de douchi, medido antes de aplastar ligeramente', '2,5 ml de Hua Tiao y hasta 2,5 ml de soja clara', '2,5–5 ml de aceite de oliva inicial, según la grasa de la panceta']
+  steps:
+    - Cuece previamente la panceta en agua hasta que quede completamente cocinada y cortable. Si se prepara con antelación, enfría pronto y refrigera. Corta en dados y seca su superficie.
+    - Dora los dados en una capa. Recupera el fondo con Hua Tiao, deja evaporar brevemente y retira la carne. Conserva una película de grasa en la sartén.
+    - Baja el calor y remueve los tres fermentados en la grasa hasta que perfumen. Añade cebolla y pimiento, después el repollo.
+    - Incorpora el arroz frío y desgranado. Separa los bloques con la espátula. Vierte la soja clara en un hueco de la sartén y reparte hasta calentar el arroz por completo.
+    - Devuelve la panceta. Retira la sartén de la placa para la primera vuelta, recupera calor, añade el verde de cebolleta y mezcla brevemente fuera de la placa. Sirve enseguida.
+  note: Enfría el arroz reservado en el plazo de una hora, refrigéralo, úsalo en 24 horas y recaliéntalo bien una sola vez. Divide la carga si la sartén empieza a acumular vapor.
+---
+
+## Tres cucharaditas y una película de grasa
+
+Un arroz frito del canal japonés Chūka Hitosuji, inspirado según su autor en Chen Kenichi, abrió esta línea de pruebas. La proporción que fijó este arroz cabe en tres cucharaditas de 5 ml. El doubanjiang aporta una base roja y picante, el tianmianjiang redondea el conjunto y el douchi deja pequeños acentos oscuros. Juntos entran en la grasa de la panceta después de retirar la carne. El aroma cambia antes de que se oscurezca la pasta. Ese es el momento de incorporar las verduras.
+
+El repollo español se eligió por su firmeza. Cortado pequeño, acompaña al grano sin perder el mordisco. La cebolleta verde llega al final, cuando el arroz vuelve a la sartén por última vez. El gesto de ola se hace con la sartén apartada de la placa, en una superficie estable. Una espátula sirve para quien prefiera mantener la sartén sobre la encimera.
+
+## Los caminos que tomó el arroz
+
+El primer éxito con lomo y un toque de ostras abrió el camino. El lomo con los tres fermentados dio un resultado más oscuro y profundo. La referencia adoptó después la panceta cocida y dorada. Los aros finos de chile fresco quedaron como variante de acabado.
+
+Las shiitake rehidratadas, cocidas y doradas acercaron el aroma a lo que el autor recuerda del socarrat. Otra tanda con más seta, menos panceta y un sofrito más suave dio un perfil fresco y punzante. Como cambiaron varios factores, el contraste sirve para escoger un perfil y plantear una nueva prueba con una sola variable.

@@ -1,0 +1,65 @@
+---
+import Site from '../layouts/Site.astro';
+---
+<Site pageTitle="Buscar" summary="Busca platos, ingredientes y técnicas en la bitácora de Sichuan Experience." noindex>
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header"><h1>Buscar</h1><p>Encuentra una receta, un ingrediente o una técnica.</p></header>
+    <form class="search-form" role="search" hidden>
+      <label for="consulta">Texto de búsqueda</label>
+      <div><input id="consulta" type="search" name="q" placeholder="Tofu, arroz, ligazón…" required /><button type="submit">Buscar</button></div>
+    </form>
+    <p id="buscar-estado" role="status"></p>
+    <ol id="buscar-resultados" class="search-results"></ol>
+    <noscript><p>Activa JavaScript para consultar el índice de búsqueda.</p></noscript>
+    <p><a href="/etiquetas/">Explorar por etiquetas</a> · <a href="/glosario/">Consultar glosario</a></p>
+  </div>
+</Site>
+<script>
+  const form = document.querySelector<HTMLFormElement>('.search-form')!;
+  const input = document.querySelector<HTMLInputElement>('#consulta')!;
+  const status = document.querySelector<HTMLParagraphElement>('#buscar-estado')!;
+  const list = document.querySelector<HTMLOListElement>('#buscar-resultados')!;
+  const indexUrl = '/pagefind/pagefind.js';
+
+  async function search(query: string) {
+    list.replaceChildren();
+    if (!query) {
+      status.textContent = 'Escribe un término para buscar.';
+      return;
+    }
+    status.textContent = 'Buscando…';
+    try {
+      const index = await import(/* @vite-ignore */ indexUrl);
+      const { results } = await index.search(query);
+      const matches = await Promise.all(results.slice(0, 30).map((result: { data: () => Promise<{ url: string; meta: { title: string }; excerpt: string }> }) => result.data()));
+      if (query !== input.value.trim()) return;
+      const template = document.createElement('template');
+      for (const match of matches) {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        const snippet = document.createElement('p');
+        link.href = match.url;
+        link.textContent = match.meta.title;
+        template.innerHTML = match.excerpt;
+        snippet.textContent = template.content.textContent;
+        item.append(link, snippet);
+        list.append(item);
+      }
+      status.textContent = results.length === 0 ? 'Sin resultados.' : matches.length === 1 ? '1 resultado.' : `${matches.length} resultados${matches.length < results.length ? ` de ${results.length}` : ''}.`;
+    } catch {
+      status.textContent = 'El índice no está disponible. Puedes explorar por etiquetas o consultar el glosario.';
+    }
+  }
+
+  form.hidden = false;
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  if (input.value.trim()) void search(input.value.trim());
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const query = input.value.trim();
+    const url = new URL(location.href);
+    url.searchParams.set('q', query);
+    history.replaceState(null, '', url);
+    void search(query);
+  });
+</script>

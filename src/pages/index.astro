@@ -1,0 +1,61 @@
+---
+import Site from '../layouts/Site.astro';
+import Photo from '../components/Photo.astro';
+import { entries, urlFor, descriptor, edition } from '../data/editorial';
+const all = await entries();
+const byId = (id: string) => {
+  const entry = all.find((item) => item.data.id === id);
+  if (!entry) throw new Error(`Falta la entrada de portada ${id}`);
+  return entry;
+};
+const cover = byId('R6');
+const mapo = byId('R4');
+const arroz = byId('R1');
+const hormigas = byId('R8');
+const cerdo = byId('D2');
+const mercado = byId('P2');
+---
+<Site>
+  <div class="frame home" data-pagefind-ignore>
+    <section class="hero" aria-labelledby="portada-titulo">
+      <div class="hero-copy">
+        <p class="eyebrow home-edition"><span>Zaragoza</span><span>{edition}</span></p>
+        <h1 id="portada-titulo">Sichuan,<br class="desktop-break" /> a fuego<br class="desktop-break" /> <em>de casa.</em></h1>
+        <p class="hero-description">{descriptor} Un diario desde la sartén doméstica en Zaragoza, entre recetas de Sichuan y producto de mercado.</p>
+        <a class="hero-button" href={urlFor(cover)}>Leer la historia del Gong Bao <span aria-hidden="true">↗</span></a>
+      </div>
+      <Photo photo={cover.data.hero!} class="cover-photo" eager sizes="(max-width: 760px) 100vw, (max-width: 1200px) 53vw, 660px" caption={false} />
+      <p class="cover-credit"><span lang="zh-Hans">宫保鸡丁</span><span>Gong Bao · Segunda prueba, 1 de diciembre</span></p>
+    </section>
+    <section class="home-section" aria-labelledby="recetario">
+      <header class="section-header"><h2 id="recetario">En la sartén</h2><a class="text-link" href="/recetas/">Ver recetas <span aria-hidden="true">↗</span></a></header>
+      <div class="feature-grid">
+        <article class="feature-primary">
+          <Photo photo={mapo.data.hero!} class="feature-map" sizes="(max-width: 760px) 100vw, 48vw" caption={false} />
+          <div class="feature-copy"><p class="eyebrow">R4 · Referencia de casa</p><h3><a href={urlFor(mapo)}>{mapo.data.title}</a></h3><p>{mapo.data.description}</p></div>
+        </article>
+        <div class="feature-secondary">
+          {[arroz, hormigas].map((item) => (
+            <article>
+              <Photo photo={item.data.hero!} sizes="(max-width: 480px) 118px, (max-width: 760px) 170px, 185px" caption={false}/>
+              <div><p class="eyebrow">{item.data.id} · Receta</p><h3><a href={urlFor(item)}>{item.data.title}</a></h3><p>{item.data.description}</p></div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="journal-band" data-pagefind-ignore>
+    <div class="frame">
+      <header class="section-header"><h2>Del diario</h2><a class="text-link" href="/diario/">Ver diario <span aria-hidden="true">↗</span></a></header>
+      <div class="journal-layout">
+        <Photo photo={cerdo.data.hero!} sizes="(max-width: 760px) 100vw, 46vw" caption={false} />
+        <div><p class="eyebrow">26 de noviembre — 4 de diciembre</p><h3><a href={urlFor(cerdo)}>{cerdo.data.title}</a></h3><p>{cerdo.data.description}</p><a class="text-link" href="/diario/cronologia/">Recorrer la cronología <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </div>
+  </section>
+  <section class="frame home-section workbench" aria-label="Técnicas y despensa" data-pagefind-ignore>
+    <article><p class="eyebrow">Técnicas</p><h2><a href="/tecnicas/tandas-y-almidon/">El último minuto empieza en la tabla</a></h2><p>Corte, hidratación y tandas para que el acabado llegue a tiempo.</p><a class="text-link" href="/tecnicas/">Explorar técnicas <span aria-hidden="true">↗</span></a></article>
+    <article class="pantry-feature"><Photo photo={mercado.data.hero!} caption={false} sizes="(max-width: 760px) 100vw, 30vw" /><div><p class="eyebrow">Despensa</p><h2><a href={urlFor(mercado)}>{mercado.data.title}</a></h2><p>Dos compras en Zaragoza y lo que entró después en la sartén.</p><a class="text-link" href="/despensa/">Abrir la despensa <span aria-hidden="true">↗</span></a></div></article>
+  </section>
+</Site>

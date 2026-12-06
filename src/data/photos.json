@@ -1,0 +1,151 @@
+{
+  "arroz-frito-v2": {
+    "height": 822,
+    "width": 951,
+    "widths": [
+      480,
+      800,
+      951
+    ]
+  },
+  "gong-bao-1": {
+    "height": 1275,
+    "width": 1019,
+    "widths": [
+      480,
+      800,
+      1019
+    ]
+  },
+  "gong-bao-2": {
+    "height": 1506,
+    "width": 1106,
+    "widths": [
+      480,
+      800,
+      1106
+    ]
+  },
+  "hormigas-arbol": {
+    "height": 1045,
+    "width": 1043,
+    "widths": [
+      480,
+      800,
+      1043
+    ]
+  },
+  "mapo-tofu-1": {
+    "height": 717,
+    "width": 766,
+    "widths": [
+      480,
+      766
+    ]
+  },
+  "mapo-tofu-2": {
+    "height": 974,
+    "width": 1037,
+    "widths": [
+      480,
+      800,
+      1037
+    ]
+  },
+  "mapo-tofu-3": {
+    "height": 1172,
+    "width": 777,
+    "widths": [
+      480,
+      777
+    ]
+  },
+  "mapo-tofu-sarten": {
+    "height": 822,
+    "width": 967,
+    "widths": [
+      480,
+      800,
+      967
+    ]
+  },
+  "mercado-verduras": {
+    "height": 876,
+    "width": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "salteado-campestre": {
+    "height": 1421,
+    "width": 1088,
+    "widths": [
+      480,
+      800,
+      1088
+    ]
+  },
+  "secreto-ajetes": {
+    "height": 714,
+    "width": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "secreto-doble-coccion": {
+    "height": 1242,
+    "width": 887,
+    "widths": [
+      480,
+      800,
+      887
+    ]
+  },
+  "secreto-pimiento": {
+    "height": 1429,
+    "width": 1088,
+    "widths": [
+      480,
+      800,
+      1088
+    ]
+  },
+  "secreto-preparado": {
+    "height": 834,
+    "width": 646,
+    "widths": [
+      480,
+      646
+    ]
+  },
+  "seta-cardo-secreto": {
+    "height": 935,
+    "width": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "tallarines-qingtian": {
+    "height": 1066,
+    "width": 553,
+    "widths": [
+      480,
+      553
+    ]
+  },
+  "tallos-y-condimentos": {
+    "height": 1477,
+    "width": 1108,
+    "widths": [
+      480,
+      800,
+      1108
+    ]
+  }
+}

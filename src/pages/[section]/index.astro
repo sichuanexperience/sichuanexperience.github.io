@@ -1,0 +1,17 @@
+---
+import Site from '../../layouts/Site.astro';
+import EntryList from '../../components/EntryList.astro';
+import { entries, sections, sectionKeys, type Section } from '../../data/editorial';
+export function getStaticPaths() {
+  return sectionKeys.map((section) => ({ params: { section } }));
+}
+const section = Astro.params.section as Section;
+const meta = sections[section];
+const items = (await entries()).filter((item) => item.collection === section);
+---
+<Site pageTitle={meta.name} summary={meta.lead} {section}>
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header"><h1>{meta.name}</h1><p>{meta.lead}</p></header>
+    <EntryList {items} withPhoto={section === 'recetas' || section === 'despensa'} />
+  </div>
+</Site>

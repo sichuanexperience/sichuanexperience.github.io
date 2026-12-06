@@ -1,0 +1,67 @@
+---
+import { render } from 'astro:content';
+import Site from '../../layouts/Site.astro';
+import Photo from '../../components/Photo.astro';
+import EntryList from '../../components/EntryList.astro';
+import photos from '../../data/photos.json';
+import { entries, sections, statuses, tags, sources, urlFor, displayDate, title, type Entry, type Tag, type Source } from '../../data/editorial';
+export async function getStaticPaths() {
+  const all = await entries();
+  return all.map((entry) => ({
+    params: { section: entry.collection, slug: entry.data.slug },
+    props: { entry, related: entry.data.related.flatMap((id) => all.filter((item) => item.data.id === id)) },
+  }));
+}
+const { entry, related } = Astro.props as { entry: Entry; related: Entry[] };
+const { data, collection: section } = entry;
+const { Content } = await render(entry);
+const recipe = entry.collection === 'recetas' ? entry.data.recipe : undefined;
+const socialPhoto = data.hero && { path: `/images/${data.hero.key}-${photos[data.hero.key as keyof typeof photos].width}.webp`, alt: data.hero.alt };
+const structured = {
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.title, description: data.description,
+  datePublished: data.publishedAt, dateModified: data.updatedAt, inLanguage: 'es-ES',
+  mainEntityOfPage: new URL(urlFor(entry), Astro.site).href, author: { '@type': 'Organization', name: title, url: Astro.site },
+  ...(socialPhoto ? { image: new URL(socialPhoto.path, Astro.site).href } : {}),
+};
+---
+<Site pageTitle={data.title} summary={data.description} {section} {socialPhoto} article>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structured).replaceAll('<', '\\u003c')} />
+  <article class:list={['article', `article-${section}`]} data-pagefind-body>
+    <header class="article-head frame">
+      <p class="eyebrow"><a href={`/${section}/`}>{sections[section].name}</a> <span aria-hidden="true">/</span> {section === 'recetas' ? `${data.id} · ` : ''}{statuses[data.status]}</p>
+      <h1 data-pagefind-meta="title">{data.title}</h1>
+      {data.chinese && <p class="chinese-title"><span lang="zh-Hans">{data.chinese.hanzi}</span> <span lang="zh-Latn-pinyin">{data.chinese.pinyin}</span></p>}
+      <p class="dek">{data.description}</p>
+      {data.cookedAt && <p class="article-date">Prueba del <time datetime={data.cookedAt}>{displayDate(data.cookedAt)}</time></p>}
+      {recipe && <a class="text-link" href="#ficha">Ir a la ficha <span aria-hidden="true">↓</span></a>}
+    </header>
+    {data.hero && <div class="frame article-visual"><Photo photo={data.hero} eager /></div>}
+    <div class="prose"><Content /></div>
+    {data.gallery.length > 0 && <div class="frame gallery">{data.gallery.map((photo) => <Photo {photo} sizes="(max-width: 640px) 100vw, 420px" />)}</div>}
+    {recipe && <section id="ficha" class="frame recipe-card" aria-labelledby="ficha-titulo">
+      <header class="recipe-card-head"><div><p class="eyebrow">{data.id} · Ficha de cocina</p><h2 id="ficha-titulo">{data.title}</h2></div><button hidden class="print" type="button">Imprimir</button></header>
+      {recipe.servings && <p class="recipe-portion">{recipe.servings}</p>}
+      <p>{recipe.basis}</p>
+      <div class="recipe-grid">
+        <div><h3>Ingredientes</h3>{recipe.ingredients.map((group) => <section><h4>{group.group}</h4><ul>{group.items.map((item) => <li>{item}</li>)}</ul></section>)}</div>
+        <div><h3>Preparación</h3><ol>{recipe.steps.map((step) => <li>{step}</li>)}</ol><p class="recipe-note">{recipe.note}</p></div>
+      </div>
+    </section>}
+    <div class="prose article-end">
+      {data.sources.length > 0 && <section aria-labelledby="referencias"><h2 id="referencias">Referencias</h2><ul>{data.sources.map((id) => {
+        const source = sources[id as Source];
+        return <li><a href={source.url} hreflang={source.lang}>{source.title}</a><br /><span class="muted">{source.note}</span></li>;
+      })}</ul></section>}
+      <p class="article-date">Fecha de edición <time datetime={data.publishedAt}>{displayDate(data.publishedAt)}</time>{data.updatedAt !== data.publishedAt && <> · Revisado el <time datetime={data.updatedAt}>{displayDate(data.updatedAt)}</time></>}</p>
+      <nav aria-label="Etiquetas del artículo" class="tag-list" data-search-exclude>{data.tags.map((tag) => <a href={`/etiquetas/${tag}/`}>{tags[tag as Tag]}</a>)}</nav>
+    </div>
+  </article>
+  {related.length > 0 && <section class="frame related" data-pagefind-ignore><h2 class="section-title">Seguir leyendo</h2><EntryList items={related} showCategory /></section>}
+</Site>
+<script>
+  const print = document.querySelector<HTMLButtonElement>('.print');
+  if (print) {
+    print.hidden = false;
+    print.addEventListener('click', () => window.print());
+  }
+</script>

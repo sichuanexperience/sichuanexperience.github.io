@@ -1,0 +1,18 @@
+---
+import Site from '../../layouts/Site.astro';
+import EntryList from '../../components/EntryList.astro';
+import { entries, tags, type Tag, type Entry } from '../../data/editorial';
+export async function getStaticPaths() {
+  const all = await entries();
+  return Object.entries(tags).map(([tag, name]) => ({
+    params: { tag }, props: { name, items: all.filter((entry) => entry.data.tags.includes(tag as Tag)) },
+  })).filter((page) => page.props.items.length > 0);
+}
+const { name, items } = Astro.props as { name: string; items: Entry[] };
+---
+<Site pageTitle={name} summary={`Entradas sobre ${name.toLocaleLowerCase('es-ES')} en Sichuan Experience.`}>
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header"><p class="eyebrow"><a href="/etiquetas/">Etiquetas</a></p><h1>{name}</h1></header>
+    <EntryList {items} showCategory />
+  </div>
+</Site>

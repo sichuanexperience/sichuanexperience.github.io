@@ -1,0 +1,12 @@
+---
+import Site from '../../layouts/Site.astro';
+import { entries, tags, type Tag } from '../../data/editorial';
+const all = await entries();
+const groups = Object.entries(tags).map(([key, name]) => ({ key, name, count: all.filter((entry) => entry.data.tags.includes(key as Tag)).length })).filter(({ count }) => count > 0);
+---
+<Site pageTitle="Etiquetas" summary="Explora las entradas de Sichuan Experience por ingrediente, técnica o tema de cocina.">
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header"><h1>Etiquetas</h1><p>Explora por ingrediente, técnica o tema.</p></header>
+    <ul class="tag-list" role="list">{groups.map(({ key, name, count }) => <li><a href={`/etiquetas/${key}/`}>{name} <span>({count})</span></a></li>)}</ul>
+  </div>
+</Site>
