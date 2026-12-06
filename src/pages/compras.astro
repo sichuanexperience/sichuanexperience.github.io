@@ -1,0 +1,28 @@
+---
+import Site from '../layouts/Site.astro';
+import Photo from '../components/Photo.astro';
+import EntryList from '../components/EntryList.astro';
+import { entries, compras, selection, urlFor } from '../data/editorial';
+const [first, second, comparison] = selection(await entries(), compras);
+---
+<Site pageTitle="Compras y hallazgos" summary="Dos visitas documentadas a tiendas asiáticas de Zaragoza, fotografías de producto y notas sobre formatos, precios históricos y usos en la sartén.">
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header">
+      <h1>Compras y hallazgos</h1>
+      <p>Qué entró en la cesta, qué acabó en la sartén y qué quedó por comparar. Precios y formatos de las visitas anotadas.</p>
+    </header>
+    <div class="story-grid shopping-stories">
+      {[first, second].map((entry) => <article>
+        <Photo photo={entry.data.hero!} sizes="(max-width: 650px) 100vw, 45vw" caption={false} />
+        <p class="eyebrow">{entry.data.id === 'D5' ? 'Galería Mundial · Octubre y noviembre' : 'Yongxing · 5 de diciembre'}</p>
+        <h2><a href={urlFor(entry)}>{entry.data.title}</a></h2>
+        <p>{entry.data.description}</p>
+      </article>)}
+    </div>
+    <section class="index-subsection" aria-labelledby="compra-despensa">
+      <h2 id="compra-despensa">De la compra a la despensa</h2>
+      <EntryList items={[comparison]} withPhoto />
+      <p><a class="text-link" href="/ingredientes/">Consultar ingredientes <span aria-hidden="true">↗</span></a></p>
+    </section>
+  </div>
+</Site>

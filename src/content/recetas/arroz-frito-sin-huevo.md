@@ -8,7 +8,7 @@ updatedAt: '2026-12-06'
 status: referencia
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [arroz, cerdo, fermentados, induccion]
-related: [D1, D2, T1, P1, F1]
+related: [D1, D2, T1, P1, F1, P3, P8, T6]
 sources: [chuka-arroz, nhs-arroz, aesan-arroz]
 chinese: { hanzi: 回锅肉炒饭, pinyin: Huíguōròu chǎofàn }
 hero:
@@ -30,6 +30,9 @@ recipe:
     - Incorpora el arroz frío y desgranado. Separa los bloques con la espátula. Vierte la soja clara en un hueco de la sartén y reparte hasta calentar el arroz por completo.
     - Devuelve la panceta. Retira la sartén de la placa para la primera vuelta, recupera calor, añade el verde de cebolleta y mezcla brevemente fuera de la placa. Sirve enseguida.
   note: Enfría el arroz reservado en el plazo de una hora, refrigéralo, úsalo en 24 horas y recaliéntalo bien una sola vez. Divide la carga si la sartén empieza a acumular vapor.
+observation:
+  heading: El grano brillante y suelto
+  text: El tostado se percibe en la panceta y en la grasa aromática. El arroz queda suelto, con una película fina y la cebolleta todavía fresca.
 ---
 
 ## Tres cucharaditas y una película de grasa
@@ -38,8 +41,18 @@ Un arroz frito del canal japonés Chūka Hitosuji, inspirado según su autor en 
 
 El repollo español se eligió por su firmeza. Cortado pequeño, acompaña al grano sin perder el mordisco. La cebolleta verde llega al final, cuando el arroz vuelve a la sartén por última vez. El gesto de ola se hace con la sartén apartada de la placa, en una superficie estable. Una espátula sirve para quien prefiera mantener la sartén sobre la encimera.
 
-## Los caminos que tomó el arroz
-
-El primer éxito con lomo y un toque de ostras abrió el camino. El lomo con los tres fermentados dio un resultado más oscuro y profundo. La referencia adoptó después la panceta cocida y dorada. Los aros finos de chile fresco quedaron como variante de acabado.
+## Una rama con shiitake
 
 Las shiitake rehidratadas, cocidas y doradas acercaron el aroma a lo que el autor recuerda del socarrat. Otra tanda con más seta, menos panceta y un sofrito más suave dio un perfil fresco y punzante. Como cambiaron varios factores, el contraste sirve para escoger un perfil y plantear una nueva prueba con una sola variable.
+
+## Del primer lomo a la panceta
+
+El primer éxito de noviembre se hizo con lomo y un toque de ostras. Al pasar a los tres fermentados, todavía con lomo, apareció un tostado profundo que al autor le recordó a carne curada. Entre el 9 y el 11 de noviembre se consolidaron la panceta cocida y dorada, el 1:1:1 y el verde añadido al apagar. El arroz del día 9 documenta la familia de pruebas. Los pequeños trozos de carne de la foto dejan abierta la variante exacta.
+
+El huevo se dejó fuera desde el principio. Era una manera de dar todo el espacio a la grasa de la panceta, al pimiento y al fondo fermentado. El huevo ya pertenecía a otras versiones de arroz frito que el autor había hecho. Reservarlo para otro plato permitió notar mejor lo que aportaba cada una de las tres pastas.
+
+## Qué mirar al repetir
+
+Si se forman bloques, comprueba primero el arroz frío y la carga. Separarlo con la espátula antes de añadir más líquido ayuda a conservar el grano. Si la sartén queda aceitosa, reduce la grasa que dejas de la panceta antes de trabajar el fermentado. El fondo se busca rojo y fragante, y conviene bajar la potencia si la pasta empieza a oscurecerse demasiado deprisa. El verde final tiene que oler todavía a cebolleta fresca.
+
+La [panceta previamente cocida](/diario/secreto-dos-cocciones/) permite concentrar el tostado al principio. Los [tres fermentados](/despensa/doubanjiang-tianmianjiang-douchi/) dan después un fondo más oscuro que el de los tallarines. La primera comparación de [arroz jazmín](/despensa/arroz-jazmin-en-arrocera/) se hizo en blanco. La ficha de R1 sigue valiendo como escala de trabajo para averiguar qué cambia al freírlo.

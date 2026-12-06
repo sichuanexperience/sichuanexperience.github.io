@@ -8,7 +8,7 @@ updatedAt: '2026-12-06'
 status: referencia
 evidence: [bitacora, fotografia, etiqueta, fuente-externa]
 tags: [cerdo, fideos, salteado, fermentados]
-related: [R1, T1, P1, D1]
+related: [R1, T1, P1, D1, P3, P4, T3]
 sources: [awei-tallarines, usda-temperatura]
 hero:
   key: tallarines-qingtian
@@ -31,6 +31,20 @@ recipe:
     - Añade ajo y jengibre, después col y tallarines. Levanta la pasta con palillos y acompaña con la espátula.
     - Reincorpora lomo y brotes, termina de cocinarlos y reparte la salsa medida. Añade cebolleta y sésamo al salir del fuego.
   note: Cocina los brotes completamente y comprueba el punto del cerdo. La señal final es un barniz fino en cada tallarín, con el fondo de la sartén libre de líquido.
+observation:
+  heading: Hebra firme, salsa medida
+  text: La pasta debe quedar cocida y elástica. Separa las hebras al escurrirlas y conserva la media cucharadita de tianmianjiang como punto de comparación.
+visuals:
+  - id: del-paquete-a-la-tabla
+    title: Del paquete a la tabla
+    layout: vitrina
+    photos:
+      - key: tallarines-qingtian-etiqueta
+        alt: Parte superior del reverso del paquete Qingtian, con los ingredientes y los dibujos de la cocción.
+        caption: Etiqueta del paquete fotografiado el 1 de noviembre. El tiempo del fabricante sirve como referencia para probar el centro antes de saltear.
+      - key: tabla-primeras-preparaciones
+        alt: Cuenco con carne troceada, cuchillo y setas sobre una tabla.
+        caption: Preparación de la cocina en los primeros días de noviembre. La toma se conserva como contexto del puesto de trabajo.
 ---
 
 ## Cocer con la sartén ya en marcha
@@ -39,8 +53,12 @@ El primer buen resultado de la serie llegó el 2 de noviembre. La demostración 
 
 El agua del marinado se trabaja hasta que deja de verse en el cuenco. La maicena se añade después y el aceite cierra la secuencia. El lomo se retira durante el salteado de la col y vuelve para completar la cocción. Así queda espacio para levantar y separar la pasta.
 
-## Dos salsas para el mismo fideo
+## Del primer éxito a la versión que se sirve
 
-La primera llevaba ostras, soja, vinagre y algo de azúcar. Se recordaba más punzante. La salsa que se eligió para invitados emplea media cucharadita de tianmianjiang y un cuarto de vinagre de arroz, con el dulzor de la propia pasta. También funcionó un uso más generoso de tianmianjiang, de dosis sin registrar. Entre las dos primeras salsas cambiaron asimismo el ácido y el azúcar.
+El 2 de noviembre, el lomo marinado y el trigo alcalino dieron por primera vez el punto de hebra suelta que el autor buscaba. El tratamiento de Awei ayudó a pensar el orden. Para fijar esa textura, se escurrió la pasta a fondo y se separó aún caliente con aceite y soja oscura. En el acabado se probó una salsa con ostras y luego la de tianmianjiang. La variante moderada de media cucharadita de esta última quedó como versión para invitados. En las comparaciones cambiaron también el ácido y el azúcar.
 
-En la variante probada con panceta, la carne se cuece primero en agua y se dora después, con media cucharadita de Hua Tiao para recuperar el fondo. Parte de su grasa queda para el sofrito. El lomo marinado sigue definiendo la ficha de referencia.
+En las pruebas apareció otra buena manera de preparar la carne. La panceta cocida de antemano y dorada con Hua Tiao dejaba un fondo más graso y tostado. El lomo marinado conserva otro tipo de suavidad, con tiras finas que se reconocen junto a la col. Las dos versiones se pueden cocinar desde la misma secuencia y comparar por separado.
+
+## Dos puntos que se deciden con la vista
+
+La hebra escurrida debe poder levantarse con palillos sin arrastrar un bloque entero. Al volver el lomo y entrar la salsa, basta cubrir las hebras con brillo. Si hay agua libre de los brotes o de la col, deja espacio y recupera calor antes de añadir más líquido. En el cuenco de marinado, el agua de [R2 entra antes de la maicena](/tecnicas/agua-en-el-marinado/), un orden distinto del que siguen los condimentos del fideo.

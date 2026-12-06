@@ -3,13 +3,14 @@ import '@fontsource-variable/newsreader';
 import '@fontsource-variable/newsreader/wght-italic.css';
 import '@fontsource-variable/dm-sans';
 import '../styles/site.css';
-import { title, description, descriptor, sections, sectionKeys, type Section } from '../data/editorial';
+import { title, description, descriptor, sections, type Section } from '../data/editorial';
 interface Props { pageTitle?: string; summary?: string; section?: Section; socialPhoto?: { path: string; alt: string }; article?: boolean; noindex?: boolean; }
 const { pageTitle, summary = description, section, socialPhoto, article = false, noindex = false } = Astro.props;
 const htmlTitle = pageTitle ? `${pageTitle} · ${title}` : `${title} — Cocina de Sichuan en Zaragoza`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const pathname = Astro.url.pathname;
 const image = socialPhoto ?? { path: '/images/gong-bao-2-800.webp', alt: 'Gong Bao con arroz blanco, segunda prueba de la bitácora' };
+const mainSections = ['recetas', 'diario', 'tecnicas', 'despensa'] as const;
 ---
 <!doctype html>
 <html lang="es-ES">
@@ -47,7 +48,8 @@ const image = socialPhoto ?? { path: '/images/gong-bao-2-800.webp', alt: 'Gong B
         </a>
       </div>
       <nav class="site-nav frame" aria-label="Navegación principal">
-        {sectionKeys.map((key) => <a href={`/${key}/`} aria-current={section === key ? (pathname === `/${key}/` ? 'page' : 'location') : undefined}>{sections[key].name}</a>)}
+        {mainSections.map((key) => <a href={`/${key}/`} aria-current={section === key ? (pathname === `/${key}/` ? 'page' : 'location') : undefined}>{sections[key].name}</a>)}
+        <a href="/compras/" aria-current={pathname === '/compras/' ? 'page' : undefined}>Compras</a>
         <a href="/glosario/" aria-current={pathname === '/glosario/' ? 'page' : undefined}>Glosario</a>
       </nav>
     </header>
@@ -56,7 +58,7 @@ const image = socialPhoto ?? { path: '/images/gong-bao-2-800.webp', alt: 'Gong B
       <div class="frame footer-grid">
         <div><a class="footer-title" href="/">{title}</a><p>{descriptor}</p></div>
         <nav aria-label="Sobre la publicación">
-          <a href="/acerca/">Acerca</a><a href="/metodologia/">Metodología</a><a href="/fuentes/">Fuentes</a><a href="/etiquetas/">Etiquetas</a><a href="/rss.xml">RSS</a>
+          <a href="/acerca/">Acerca</a><a href="/reflexiones/">Reflexiones</a><a href="/metodologia/">Metodología</a><a href="/fuentes/">Fuentes</a><a href="/etiquetas/">Etiquetas</a><a href="/rss.xml">RSS</a>
         </nav>
         <span class="footer-local">Zaragoza · <span lang="zh-Hans">川味探索</span></span>
       </div>

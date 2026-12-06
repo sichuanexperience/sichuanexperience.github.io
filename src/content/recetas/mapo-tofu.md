@@ -9,23 +9,13 @@ cookedAt: '2026-11-23'
 status: referencia
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [tofu, ligazon, pimienta-sichuan, fermentados]
-related: [D1, R3, R8, P1]
+related: [D1, R3, R8, P1, P9, T4, T7]
 sources: [wang-mapo, usda-temperatura]
 chinese: { hanzi: 麻婆豆腐, pinyin: Mápó dòufu }
 hero:
   key: mapo-tofu-3
   alt: Cuenco de mapo tofu con dados claros en salsa rojiza y un cuenco de arroz blanco servido aparte.
   caption: Tercera prueba, 22 de noviembre. Servir el arroz aparte permitió conservar la salsa alrededor del tofu. La ficha recoge el acabado de la cuarta.
-gallery:
-  - key: mapo-tofu-1
-    alt: Cuenco pequeño de tofu con abundante cerdo picado visible en la superficie.
-    caption: 19 de noviembre. En la primera prueba el picado dominaba y el autor echó en falta salsa.
-  - key: mapo-tofu-sarten
-    alt: Dados de tofu rodeados de salsa roja dentro de la sartén inoxidable.
-    caption: 20 de noviembre. El tofu ya ocupa más espacio en la segunda prueba.
-  - key: mapo-tofu-2
-    alt: Dados de tofu con picado de cerdo y una cuchara china al lado del cuenco.
-    caption: La segunda prueba, servida. Aún quedaba por resolver cómo conservar la salsa al comerla con arroz.
 recipe:
   servings: Una ración abundante con arroz aparte
   basis: Fórmula orientativa para reproducir el resultado sensorial de la cuarta prueba. Los pesos y el volumen de caldo de aquella cena siguen sin registrarse con precisión.
@@ -41,14 +31,36 @@ recipe:
     - Remueve la maicena y liga en dos o tres incorporaciones. Añade la primera mitad de cayena y pimienta durante la ligazón.
     - Sirve el tofu con salsa, espolvorea la otra mitad de la mezcla y termina con verde de cebolleta crudo. Lleva el arroz en su cuenco.
   note: Detén la ligazón cuando la salsa se adhiera con brillo y todavía fluya. Si reduce demasiado antes de espesar, corrige con un poco de caldo caliente.
+observation:
+  heading: Una salsa que fluye alrededor del tofu
+  text: Sirve el arroz en su cuenco. El tofu conserva su salsa y cada cucharada puede recoger una proporción distinta de arroz y fondo.
+visuals:
+  - id: mapo-entre-pruebas
+    title: Del picado al tofu
+    lead: Tres tomas del archivo V2 documentan las dos primeras ejecuciones. La foto de apertura muestra la tercera.
+    photos:
+      - key: mapo-tofu-1
+        label: 19 de noviembre · Primera prueba
+        alt: Cuenco con tofu y abundante cerdo picado en la superficie.
+        caption: El picado todavía ocupa gran parte del cuenco y la salsa queda corta.
+      - key: mapo-tofu-sarten
+        label: 20 de noviembre · En la sartén
+        alt: Sartén de acero con dados de tofu en una salsa roja.
+        caption: La segunda ejecución dio más espacio al tofu y al caldo.
+      - key: mapo-tofu-2
+        label: 20 de noviembre · En el cuenco
+        alt: Cuenco con dados de tofu y salsa, acompañado de una cuchara china.
+        caption: La salsa aún se absorbía enseguida al mezclar con el arroz. La siguiente prueba separó ambos recipientes.
 ---
-
-## Que el tofu ocupe el plato
-
-El tofu fue durante mucho tiempo una asignatura pendiente. El 19 de noviembre, con tofu firme, llegó la primera versión que el autor disfrutó. La carne todavía dominaba; había bastante picado para la cantidad de tofu y poco líquido libre. En la segunda prueba se invirtió esa relación. El arroz absorbió la salsa enseguida y se perdió buena parte de su textura.
-
-En la tercera se llevó el arroz a otro cuenco. El cerdo quedó integrado en el fondo y el tofu conservó alrededor una salsa melosa. El 23 de noviembre volvió a aparecer el punto buscado. Esa cuarta prueba fijó el acabado en dos momentos: parte del polvo de cayena y huajiao dentro de la ligazón, parte sobre el plato, junto al verde crudo. El efecto *má* queda perfumado y perceptible, acompañado por el picante de la cayena.
 
 ## Una referencia con espacio para comparar
 
 La técnica de picar juntos chile seco y pimienta de Sichuan remite al <span lang="zh-Hans">刀口辣椒</span> (<span lang="zh-Latn-pinyin">dāokǒu làjiāo</span>) de Wang Gang. La versión doméstica empleó cayena y ligó la salsa en tandas, comprobando la consistencia entre cada incorporación. El tofu firme sigue como punto de partida. En diciembre se compró tofu blando para una futura comparación.
+
+## Cuatro pruebas, cuatro decisiones
+
+El tofu fue durante mucho tiempo una asignatura pendiente. El 19 de noviembre llegó la primera versión que el autor disfrutó. Llevaba aproximadamente 120 g de tofu, 80 g de carne y 150 ml de agua. La carne dominaba visualmente y quedaba poco caldo. La segunda aumentó el tofu y dejó más salsa, pero el arroz seco la absorbía al mezclar. Para la tercera ya había bastante tofu, menos carne y un cuenco de arroz separado. El caldo se construyó en dos aportes y se ligó después de recuperar el fondo.
+
+La cuarta fijó la densidad preferida y el reparto de la cayena y el huajiao. El volumen que se usó aquella noche quedó sin medir con precisión. La señal que sí se conservó fue el brillo que se movía al inclinar la sartén. Si la salsa apenas despega de la cuchara, interesa corregir volumen antes de seguir ligando. Si los dados empiezan a rozarse y abrirse, conviene disminuir el movimiento y el hervor.
+
+El [tofu firme](/despensa/tofu-firme-y-blando/) permitió repetir tamaño de dados y manipulación. El picado quedó en segundo plano, repartido por el fondo. En los [fideos de boniato](/recetas/hormigas-trepando-al-arbol/), por el contrario, la firmeza de esos granos forma parte del bocado. La comparación ayuda a decidir cuánto picar para cada plato.

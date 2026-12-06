@@ -11,7 +11,7 @@ const webRoot = join(repository, 'dist');
 const report = [];
 const check = (condition, message) => { if (!condition) report.push(message); };
 const textExtensions = new Set(['.astro', '.css', '.js', '.json', '.md', '.mjs', '.py', '.svg', '.ts', '.txt', '.xml', '.yaml', '.yml', '.html']);
-const privateNames = /(?:^|\/)(?:documentacion-privada|fotografias-privadas|originales|private|privado|input|inputs)(?:\/|$)|(?:^|\/)(?:\.env[^/]*|inventario-imagenes\.csv|orden_codex[^/]*|(?:base|actualizacion)_v[0-9][^/]*|.*manifiesto-privado.*|.*\.(?:zip|tar|7z|pem|key|sqlite))$/i;
+const privateNames = /(?:^|\/)(?:documentacion-privada|fotografias-privadas|originales|private|privado|input|inputs)(?:\/|$)|(?:^|\/)(?:\.env[^/]*|inventario-imagenes\.csv|orden_codex[^/]*|estado_del_arte_sichuan_experience[^/]*|(?:base|actualizacion)_v[0-9][^/]*|.*manifiesto-privado.*|.*\.(?:zip|tar|7z|pem|key|sqlite))$/i;
 const secrets = /-----BEGIN [A-Z ]*PRIVATE KEY-----|\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|AKIA[A-Z0-9]{16}|sk-(?:proj-)?[A-Za-z0-9_-]{35,})\b/;
 const privateLinks = /https?:\/\/(?:chatgpt\.com|chat\.openai\.com)\/(?:c|share)\//i;
 

@@ -4,7 +4,13 @@ import { z } from 'astro/zod';
 
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const day = z.iso.date();
-const photo = z.object({ key: slug, alt: z.string().min(12), caption: z.string().min(12) });
+const photo = z.object({
+  key: slug,
+  alt: z.string().min(12),
+  caption: z.string().min(12),
+  label: z.string().optional(),
+  fit: z.enum(['encuadre', 'completa']).default('encuadre'),
+});
 const article = z.object({
   id: z.string().regex(/^[A-Z]+[0-9]+$/),
   slug,
@@ -20,6 +26,14 @@ const article = z.object({
   sources: z.array(slug).default([]),
   hero: photo.optional(),
   gallery: z.array(photo).default([]),
+  visuals: z.array(z.object({
+    id: slug,
+    title: z.string(),
+    lead: z.string().optional(),
+    layout: z.enum(['serie', 'vitrina']).default('serie'),
+    photos: z.array(photo).min(2).max(4),
+  })).default([]),
+  observation: z.object({ heading: z.string(), text: z.string() }).optional(),
   chinese: z.object({ hanzi: z.string(), pinyin: z.string() }).optional(),
 });
 

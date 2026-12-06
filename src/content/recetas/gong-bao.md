@@ -9,17 +9,13 @@ cookedAt: '2026-12-01'
 status: referencia
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [pollo, chile, ligazon, salteado]
-related: [T1, R8, P1, D1]
+related: [T1, R8, P1, D1, P4, P5, T3, D4]
 sources: [wang-gong-bao, usda-temperatura]
 chinese: { hanzi: 宫保鸡丁, pinyin: Gōngbǎo jīdīng }
 hero:
   key: gong-bao-2
   alt: Gong Bao de pollo, cacahuetes y aromáticos verdes con arroz blanco en un plato ovalado sobre madera.
   caption: Segunda ejecución, 1 de diciembre. El plato preferido de la primera serie de pruebas.
-gallery:
-  - key: gong-bao-1
-    alt: Primera ejecución del Gong Bao, con trozos de pollo y aromáticos verdes junto a arroz blanco.
-    caption: Primera ejecución, 30 de noviembre. El tostado y la jugosidad ya gustaban; los fragmentos de chile concentraban el picor.
 recipe:
   basis: Reconstrucción parcial del 1 de diciembre. Se conserva la secuencia y se marcan las cantidades estimadas o recordadas. El peso total del pollo quedó sin anotar.
   ingredients:
@@ -35,6 +31,20 @@ recipe:
     - Fríe el pollo en tandas pequeñas y resérvalo. Perfuma aceite con chile y huajiao, añade los aromáticos y recupera el pollo.
     - Incorpora la salsa y deja que ligue y recubra los dados. Comprueba que el pollo alcance 74 °C en el centro y agrega los cacahuetes justo al servir.
   note: La salsa recordada quedó sin soja oscura, que sí se usó para marinar. Las cantidades incompletas son una reconstrucción de la cena.
+observation:
+  heading: El cacahuete da el punto final
+  text: Reúne pollo y salsa, comprueba la cocción y añade los cacahuetes justo al servir. El crujido acentúa la suavidad del dado de pollo.
+visuals:
+  - id: primera-prueba-y-chile
+    title: Antes de cambiar el corte del chile
+    photos:
+      - key: gong-bao-1
+        alt: Primera ejecución del Gong Bao con arroz blanco en un plato ovalado.
+        caption: Primera prueba del 30 de noviembre. El pollo quedó jugoso. Los fragmentos pequeños daban picos de picante.
+      - key: erjingtiao-seco
+        fit: completa
+        alt: Bolsa de chiles Erjingtiao secos comprada a finales de noviembre.
+        caption: El Erjingtiao de la serie. Para la segunda cena se cortaron segmentos mayores con tijeras.
 ---
 
 ## Lo que cambió en veinticuatro horas
@@ -48,3 +58,11 @@ Al día siguiente se cortaron los chiles con tijera en segmentos mayores. Se mod
 El interior quedó muy suave y la superficie sedosa, casi gelatinosa. El cacahuete se oía al morder. El vinagre se distinguía en el agridulce y la salsa cubría los dados en una capa fina. Quedaba un picor moderado, con algún pico de chile y un efecto *má* que duraba después.
 
 La segunda ejecución fue la preferida. Cambiaron a la vez el corte, el marinado, el tamaño del chile, la pimienta y la secuencia térmica. El resultado orienta la siguiente prueba. Para medir qué aporta el agua, conviene mantener iguales el resto de los pasos. La bitácora registra repeticiones hasta el 3 de diciembre y conserva dos fotografías confirmadas.
+
+## La salsa que se puede reconstruir
+
+La segunda prueba se recuerda por el vinagre negro más definido y una capa de salsa fina. La reconstrucción parte de tres cucharaditas de [Hua Tiao](/despensa/vinagre-negro-y-hua-tiao/#hua-tiao) y aproximadamente una y media de [vinagre negro](/despensa/vinagre-negro-y-hua-tiao/#vinagre-negro). El azúcar se recuerda alrededor de 3 g. La cantidad exacta de almidón y soja clara quedó abierta. La soja oscura había entrado con el pollo y se omitió de la salsa esa noche. El resultado gustó por cómo llegaban juntos el ácido, el aroma tostado y el cacahuete.
+
+## Qué conservar al repetir
+
+Hasta el 3 de diciembre se volvió a cocinar el plato, ajustando cantidades por intuición. Para comprobar un cambio concreto, inténtalo con el mismo [orden de marinado](/tecnicas/agua-en-el-marinado/), el mismo tamaño de dado y el mismo acabado. La segunda ejecución combinó marinado, más tostado del chile, menos huajiao y tandas de fritura. Esa combinación es el punto de partida preferido. El sonido del cacahuete al morder sigue siendo la manera más directa de comprobar que llegó a tiempo.

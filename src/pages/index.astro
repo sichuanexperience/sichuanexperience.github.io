@@ -1,19 +1,10 @@
 ---
 import Site from '../layouts/Site.astro';
 import Photo from '../components/Photo.astro';
-import { entries, urlFor, descriptor, edition } from '../data/editorial';
+import { entries, urlFor, descriptor, edition, sections, selection } from '../data/editorial';
 const all = await entries();
-const byId = (id: string) => {
-  const entry = all.find((item) => item.data.id === id);
-  if (!entry) throw new Error(`Falta la entrada de portada ${id}`);
-  return entry;
-};
-const cover = byId('R6');
-const mapo = byId('R4');
-const arroz = byId('R1');
-const hormigas = byId('R8');
-const cerdo = byId('D2');
-const mercado = byId('P2');
+const [cover, mapo, arroz, hormigas, cerdo, mercado] = selection(all, ['R6', 'R4', 'R1', 'R8', 'D2', 'P2']);
+const newStories = selection(all, ['T3', 'P5', 'D6']);
 ---
 <Site>
   <div class="frame home" data-pagefind-ignore>
@@ -21,12 +12,21 @@ const mercado = byId('P2');
       <div class="hero-copy">
         <p class="eyebrow home-edition"><span>Zaragoza</span><span>{edition}</span></p>
         <h1 id="portada-titulo">Sichuan,<br class="desktop-break" /> a fuego<br class="desktop-break" /> <em>de casa.</em></h1>
-        <p class="hero-description">{descriptor} Un diario desde la sartén doméstica en Zaragoza, entre recetas de Sichuan y producto de mercado.</p>
-        <a class="hero-button" href={urlFor(cover)}>Leer la historia del Gong Bao <span aria-hidden="true">↗</span></a>
+        <p class="hero-description">Un recetario para volver a cocinar y un diario para recordar lo aprendido en una cocina de Zaragoza. {descriptor}</p>
+        <div class="hero-actions">
+          <a class="hero-button" href="/repertorio/">Abrir el recetario <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href={urlFor(cover)}>Leer la historia del Gong Bao <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <Photo photo={cover.data.hero!} class="cover-photo" eager sizes="(max-width: 760px) 100vw, (max-width: 1200px) 53vw, 660px" caption={false} />
       <p class="cover-credit"><span lang="zh-Hans">宫保鸡丁</span><span>Gong Bao · Segunda prueba, 1 de diciembre</span></p>
     </section>
+    <nav class="edition-paths" aria-label="Explorar la segunda edición">
+      <a href="/tecnicas/">Técnicas de cocina <span aria-hidden="true">↗</span></a>
+      <a href="/ingredientes/">Índice de ingredientes <span aria-hidden="true">↗</span></a>
+      <a href="/compras/">Compras y hallazgos <span aria-hidden="true">↗</span></a>
+      <a href="/diario/cronologia/">Cronología <span aria-hidden="true">↗</span></a>
+    </nav>
     <section class="home-section" aria-labelledby="recetario">
       <header class="section-header"><h2 id="recetario">En la sartén</h2><a class="text-link" href="/recetas/">Ver recetas <span aria-hidden="true">↗</span></a></header>
       <div class="feature-grid">
@@ -44,6 +44,17 @@ const mercado = byId('P2');
         </div>
       </div>
     </section>
+    <section class="home-section" aria-labelledby="ampliacion">
+      <header class="section-header"><h2 id="ampliacion">En esta edición</h2></header>
+      <div class="story-grid edition-stories">
+        {newStories.map((entry) => <article>
+          <Photo photo={entry.data.hero!} sizes="(max-width: 650px) 100vw, 30vw" caption={false} />
+          <p class="eyebrow">{entry.data.id === 'D6' ? 'Compras' : sections[entry.collection].name}</p>
+          <h3><a href={urlFor(entry)}>{entry.data.title}</a></h3>
+          <p>{entry.data.description}</p>
+        </article>)}
+      </div>
+    </section>
   </div>
   <section class="journal-band" data-pagefind-ignore>
     <div class="frame">
@@ -55,7 +66,7 @@ const mercado = byId('P2');
     </div>
   </section>
   <section class="frame home-section workbench" aria-label="Técnicas y despensa" data-pagefind-ignore>
-    <article><p class="eyebrow">Técnicas</p><h2><a href="/tecnicas/tandas-y-almidon/">El último minuto empieza en la tabla</a></h2><p>Corte, hidratación y tandas para que el acabado llegue a tiempo.</p><a class="text-link" href="/tecnicas/">Explorar técnicas <span aria-hidden="true">↗</span></a></article>
+    <article><p class="eyebrow">Reflexiones</p><h2><a href="/reflexiones/cocina-del-momento/">Cocina del momento</a></h2><p>Lo que una seta y unos tallos de ajo enseñan sobre adaptar una técnica al producto que llega del mercado.</p><a class="text-link" href="/reflexiones/">Explorar las reflexiones <span aria-hidden="true">↗</span></a></article>
     <article class="pantry-feature"><Photo photo={mercado.data.hero!} caption={false} sizes="(max-width: 760px) 100vw, 30vw" /><div><p class="eyebrow">Despensa</p><h2><a href={urlFor(mercado)}>{mercado.data.title}</a></h2><p>Dos compras en Zaragoza y lo que entró después en la sartén.</p><a class="text-link" href="/despensa/">Abrir la despensa <span aria-hidden="true">↗</span></a></div></article>
   </section>
 </Site>

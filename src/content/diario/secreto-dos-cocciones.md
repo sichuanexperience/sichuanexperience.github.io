@@ -9,21 +9,35 @@ status: probado
 evidence: [bitacora, fotografia, fuente-externa]
 sources: [wang-cerdo]
 tags: [cerdo, salteado, variantes, fermentados]
-related: [R1, D1, T1, T2]
+related: [R1, D1, T2, T4, T5, P3]
 hero:
   key: secreto-ajetes
   alt: Secreto de cerdo salteado con ajetes en un plato cuadrado, con arroz en un cuenco aparte.
   caption: 26 de noviembre. Secreto fileteado en crudo, con ajetes y ajo. Se conserva una vista editorial de las dos tomas de ese plato.
-gallery:
-  - key: secreto-preparado
-    alt: Secreto de cerdo ya cocido y laminado junto a pimiento verde cortado en una tabla.
-    caption: 27 de noviembre. La carne se coció en agua antes de cortarla y dorarla en la sartén.
-  - key: secreto-doble-coccion
-    alt: Secreto doblemente cocinado con pimiento verde y arroz en un cuenco separado.
-    caption: 27 de noviembre. Prueba de huiguorou con pimiento verde italiano.
-  - key: secreto-pimiento
-    alt: Lonchas de secreto con pimiento verde, chile rojo y puerro junto a arroz blanco.
-    caption: 4 de diciembre. Dos tandas de carne, pimiento con mordisco y puerro verde.
+visuals:
+  - id: del-corte-al-fuego
+    title: Del corte al fuego
+    lead: El mismo corte se laminó crudo el primer día y se cortó después de cocerlo el segundo.
+    photos:
+      - key: secreto-corte-ajetes
+        label: 26 de noviembre · Corte en crudo
+        alt: Piezas de secreto, tiras crudas, ajo y ajetes sobre una tabla.
+        caption: La carne se cortó a contrafibra y pasó directamente a la sartén.
+      - key: secreto-preparado
+        label: 27 de noviembre · Cocción previa
+        alt: Secreto de cerdo ya cocido y laminado junto a pimiento verde cortado en una tabla.
+        caption: La carne se coció en agua antes de cortarla y dorarla en la sartén.
+  - id: dos-acabados-del-secreto
+    title: Pimiento, puerro y una tanda más
+    photos:
+      - key: secreto-doble-coccion
+        label: 27 de noviembre
+        alt: Secreto doblemente cocinado con pimiento verde y arroz en un cuenco separado.
+        caption: Prueba de huiguorou con pimiento verde italiano. El autor asoció el sabor interior al de un jamón serrano ligeramente salteado.
+      - key: secreto-pimiento
+        label: 4 de diciembre
+        alt: Lonchas de secreto con pimiento verde, chile rojo y puerro junto a arroz blanco.
+        caption: Dos tandas de carne, pimiento con mordisco y puerro verde. El douchi entero se distinguía mejor.
 ---
 
 ## 26 de noviembre · El tostado

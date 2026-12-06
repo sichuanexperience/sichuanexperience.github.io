@@ -12,6 +12,19 @@ const items = (await entries()).filter((item) => item.collection === section);
 <Site pageTitle={meta.name} summary={meta.lead} {section}>
   <div class="frame index-page" data-pagefind-ignore>
     <header class="index-header"><h1>{meta.name}</h1><p>{meta.lead}</p></header>
-    <EntryList {items} withPhoto={section === 'recetas' || section === 'despensa'} />
+    {section === 'recetas' && <nav class="index-links" aria-label="Explorar las recetas">
+      <a class="text-link" href="/repertorio/">Repertorio de casa <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="/ingredientes/">Índice de ingredientes <span aria-hidden="true">↗</span></a>
+    </nav>}
+    {section === 'diario' && <nav class="index-links" aria-label="Explorar el diario">
+      <a class="text-link" href="/diario/cronologia/">Cronología de las pruebas <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="/compras/">Compras y hallazgos <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="/reflexiones/">Reflexiones <span aria-hidden="true">↗</span></a>
+    </nav>}
+    {section === 'despensa' && <nav class="index-links" aria-label="Explorar la despensa">
+      <a class="text-link" href="/ingredientes/">Índice de ingredientes <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="/compras/">Compras y hallazgos <span aria-hidden="true">↗</span></a>
+    </nav>}
+    <EntryList {items} withPhoto={section !== 'reflexiones'} recipeJump={section === 'recetas'} />
   </div>
 </Site>

@@ -16,6 +16,7 @@ const { entry, related } = Astro.props as { entry: Entry; related: Entry[] };
 const { data, collection: section } = entry;
 const { Content } = await render(entry);
 const recipe = entry.collection === 'recetas' ? entry.data.recipe : undefined;
+const { observation, visuals } = data;
 const socialPhoto = data.hero && { path: `/images/${data.hero.key}-${photos[data.hero.key as keyof typeof photos].width}.webp`, alt: data.hero.alt };
 const structured = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.title, description: data.description,
@@ -34,9 +35,24 @@ const structured = {
       <p class="dek">{data.description}</p>
       {data.cookedAt && <p class="article-date">Prueba del <time datetime={data.cookedAt}>{displayDate(data.cookedAt)}</time></p>}
       {recipe && <a class="text-link" href="#ficha">Ir a la ficha <span aria-hidden="true">↓</span></a>}
+      {visuals.length > 0 && <nav class="article-jumps" aria-label="Secuencias fotográficas">
+        {visuals.map((block) => <a class="text-link" href={`#${block.id}`}>{block.title} <span aria-hidden="true">↓</span></a>)}
+      </nav>}
     </header>
     {data.hero && <div class="frame article-visual"><Photo photo={data.hero} eager /></div>}
     <div class="prose"><Content /></div>
+    {observation && <aside class="prose observation" aria-labelledby="observacion">
+      <h2 id="observacion">{observation.heading}</h2><p>{observation.text}</p>
+    </aside>}
+    {visuals.map((block) => <section id={block.id} class="frame visual-sequence" aria-labelledby={`${block.id}-titulo`}>
+      <header class="visual-sequence-head">
+        <h2 id={`${block.id}-titulo`}>{block.title}</h2>
+        {block.lead && <p>{block.lead}</p>}
+      </header>
+      <div class:list={['visual-frames', `visual-frames-${block.layout}`, { 'visual-frames-wide': block.photos.length > 2 }]}>
+        {block.photos.map((photo) => <Photo {photo} sizes={block.photos.length > 2 ? '(max-width: 600px) 100vw, 350px' : '(max-width: 600px) 100vw, 520px'} />)}
+      </div>
+    </section>)}
     {data.gallery.length > 0 && <div class="frame gallery">{data.gallery.map((photo) => <Photo {photo} sizes="(max-width: 640px) 100vw, 420px" />)}</div>}
     {recipe && <section id="ficha" class="frame recipe-card" aria-labelledby="ficha-titulo">
       <header class="recipe-card-head"><div><p class="eyebrow">{data.id} · Ficha de cocina</p><h2 id="ficha-titulo">{data.title}</h2></div><button hidden class="print" type="button">Imprimir</button></header>

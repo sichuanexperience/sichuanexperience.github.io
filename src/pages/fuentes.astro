@@ -1,10 +1,12 @@
 ---
 import Site from '../layouts/Site.astro';
-import { sources } from '../data/editorial';
+import { sources, type Source } from '../data/editorial';
+const group = (title: string, ids: Source[]) => ({ title, items: ids.map((id) => sources[id]) });
 const groups = [
-  { title: 'Cocina y demostraciones', items: Object.values(sources).slice(0, 6) },
-  { title: 'Seguridad alimentaria', items: Object.values(sources).slice(6, 9) },
-  { title: 'Ingredientes y procedencia', items: Object.values(sources).slice(9) },
+  group('Cocina y demostraciones', ['wang-gong-bao', 'wang-mapo', 'wang-hormigas', 'wang-cerdo', 'awei-tallarines', 'chuka-arroz']),
+  group('Seguridad alimentaria', ['nhs-arroz', 'aesan-arroz', 'usda-temperatura', 'usda-marinado']),
+  group('Ingredientes y procedencia', ['pixian-ig', 'pixian-elaboracion']),
+  group('Utensilios', ['debuyer-campesina']),
 ];
 ---
 <Site pageTitle="Fuentes" summary="Referencias de Wang Gang, organismos de seguridad alimentaria y documentación china sobre el doubanjiang de Pixian.">

@@ -1,8 +1,8 @@
 ---
 import { sections, urlFor, statuses, type Entry } from '../data/editorial';
 import Photo from './Photo.astro';
-interface Props { items: Entry[]; showCategory?: boolean; withPhoto?: boolean; }
-const { items, showCategory = false, withPhoto = false } = Astro.props;
+interface Props { items: Entry[]; showCategory?: boolean; withPhoto?: boolean; recipeJump?: boolean; }
+const { items, showCategory = false, withPhoto = false, recipeJump = false } = Astro.props;
 ---
 <ul class="entry-list" role="list">
   {items.map((entry) => (
@@ -12,6 +12,7 @@ const { items, showCategory = false, withPhoto = false } = Astro.props;
         <p class="eyebrow">{showCategory ? sections[entry.collection].name : entry.collection === 'recetas' ? `${entry.data.id} · ${statuses[entry.data.status]}` : statuses[entry.data.status]}</p>
         <h2><a href={urlFor(entry)}>{entry.data.title}</a></h2>
         <p>{entry.data.description}</p>
+        {recipeJump && entry.collection === 'recetas' && <a class="text-link entry-jump" href={`${urlFor(entry)}#ficha`} aria-label={`Ficha de cocina de ${entry.data.title}`}>Ficha de cocina <span aria-hidden="true">↗</span></a>}
       </div>
       <a class="list-arrow" tabindex="-1" aria-hidden="true" href={urlFor(entry)}>↗</a>
     </li>

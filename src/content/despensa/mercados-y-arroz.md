@@ -40,3 +40,7 @@ Los precios corresponden a esas compras. Los formatos, las etiquetas y la existe
 En casa coinciden productos de supermercado español, hortalizas de mercado y condimentos de tiendas asiáticas. El pimiento italiano funcionó con el secreto porque conservaba el mordisco al asentarse en la salsa. Los tallos de ajo sostuvieron una cocción corta junto a la seta de cardo. La compra se vuelve útil cuando la forma, la humedad o la salinidad de un ingrediente explican algo que pasó en la sartén.
 
 El Hua Tiao se empleó en marinado y para levantar el fondo. El vinagre negro se usó en el Gong Bao por el contraste con el azúcar. Para el vinagre claro de R2 interesaba una acidez medida. Registrar para qué se usó cada botella ayuda a escoger la siguiente compra.
+
+## Seguir las visitas
+
+Las fotos de [la primera cesta](/diario/primera-cesta-asiatica/) permiten volver a los formatos vistos en octubre y noviembre. La [cesta de Yongxing](/diario/compra-yongxing/) recoge qué se compró para probar ese mismo día y qué quedó para más adelante. El [jazmín en arrocera](/despensa/arroz-jazmin-en-arrocera/) conserva la primera comparación en blanco y una pauta para estudiar su textura al freírlo.

@@ -41,3 +41,7 @@ En la cata doméstica, el huajiao verde evocó hoja de cítrico y pino, y el roj
 El meigancai de Shaoxing del archivo declara mostaza y sal. El zhacai de Chongqing es otro producto y aparece también como compra documental. El yacai de Yibin sigue en la lista. Su papel en las judías de [R9](/diario/proximos-ensayos/) se estudiará por separado para ver cuánto cambia el fondo.
 
 Para contrastar un condimento, conviene anotar marca y variante, dosis por ración y salinidad del resto de salsas. Probar en la misma técnica da más información que añadir un bote a un salteado improvisado.
+
+## Seguir un ingrediente hasta el plato
+
+El [índice de ingredientes](/ingredientes/) permite llegar directamente al uso de cada condimento. Para comparar cortes y dosis, consulta [tres fermentados, tres trabajos](/despensa/doubanjiang-tianmianjiang-douchi/). Las fotos de [chiles secos y en tarro](/despensa/chiles-secos-y-encurtidos/) conservan las etiquetas que guiaron la compra. Las [verduras conservadas](/despensa/verduras-conservadas/) tienen su propia nota de usos probados y ensayos pendientes.

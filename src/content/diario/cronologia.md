@@ -38,3 +38,9 @@ Para el [mapo tofu](/recetas/mapo-tofu/) se recuperaron imágenes del 19, 20 y 2
 | 5 de diciembre | Primera ejecución de [hormigas trepando al árbol](/recetas/hormigas-trepando-al-arbol/). El picado de cerdo convenció y el fideo pidió menos hidratación. |
 
 En cinco semanas cambió lo que se miraba al terminar. Al principio bastaba con separar los tallarines y oír las patatas. Luego importó cuánto fondo recogía el arroz, cómo se movía la salsa en el cuenco y qué aromático seguía presente después del último bocado.
+
+## Del primer plato al repertorio
+
+Hay cuatro inflexiones que se pueden seguir desde la misma tabla. El [lomo de los tallarines](/tecnicas/agua-en-el-marinado/) fijó un orden de marinado. El [arroz con tres fermentados](/despensa/doubanjiang-tianmianjiang-douchi/) dio al sofrito una proporción repetible. El [mapo](/recetas/mapo-tofu/#mapo-entre-pruebas) enseñó a observar el movimiento de la salsa al servir. Y la serie de [Gong Bao](/diario/repetir-mientras-el-sabor-esta-fresco/) mostró cuánto cambia el acabado cuando la cocina está preparada para reunir y servir.
+
+La primera cesta de octubre llevó col, brotes, tallarines y condimentos que ya tenían tarea. La de [Yongxing](/diario/compra-yongxing/) traía también preguntas para otro día, como el tofu blando o la comparación entre marcas de doubanjiang. El [repertorio de casa](/repertorio/) reúne los platos fijados a partir de esas pruebas.

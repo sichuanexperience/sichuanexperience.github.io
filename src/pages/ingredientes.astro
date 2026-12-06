@@ -1,0 +1,45 @@
+---
+import Site from '../layouts/Site.astro';
+const groups = [
+  { id: 'condimentos', title: 'Salsas y fermentados', items: [
+    ['Doubanjiang de Pixian', '/despensa/doubanjiang-tianmianjiang-douchi/#doubanjiang', 'Pasta de habas que perfuma el sofrito'],
+    ['Douchi', '/despensa/doubanjiang-tianmianjiang-douchi/#douchi', 'Soja fermentada, entera o aplastada'],
+    ['Tianmianjiang', '/despensa/doubanjiang-tianmianjiang-douchi/#tianmianjiang', 'Dulzor y cuerpo en fideos y salsas'],
+    ['Salsa de ostras', '/despensa/vinagre-negro-y-hua-tiao/#ostras', 'Barniz breve o salsa para mojar'],
+    ['Vinagre negro', '/despensa/vinagre-negro-y-hua-tiao/#vinagre-negro', 'Acidez del agridulce del Gong Bao'],
+    ['Hua Tiao', '/despensa/vinagre-negro-y-hua-tiao/#hua-tiao', 'Vino del marinado y del desglasado'],
+  ] },
+  { id: 'aromas', title: 'Chiles, pimientas y verdes', items: [
+    ['Chile seco', '/despensa/chiles-secos-y-encurtidos/#chile-seco', 'Tamaño del corte, tostado y presencia en boca'],
+    ['Chiles encurtidos', '/despensa/chiles-secos-y-encurtidos/#chile-encurtido', 'Salinidad y aroma de los distintos tarros'],
+    ['Pimienta de Sichuan', '/tecnicas/picante-y-huajiao/#dos-huajiao', 'Huajiao rojo, májiāo verde y sensación má'],
+    ['Ajetes, puerro y cebolleta', '/tecnicas/cuando-entran-los-verdes/', 'Cuándo entra cada verde en la sartén'],
+  ] },
+  { id: 'texturas', title: 'Granos, tofu y conservas', items: [
+    ['Arroz jazmín', '/despensa/arroz-jazmin-en-arrocera/', 'La primera comparación en blanco'],
+    ['Tallarines alcalinos', '/recetas/tallarines-alcalinos/', 'Firmeza y elasticidad en la sartén'],
+    ['Fideos de boniato', '/despensa/boniato-bambu-oreja/#fideo-de-boniato', 'Cuánta hidratación admite el fideo'],
+    ['Oreja de madera y bambú', '/despensa/boniato-bambu-oreja/#oreja-y-bambu', 'Dos texturas para el próximo Yuxiang'],
+    ['Tofu firme y blando', '/despensa/tofu-firme-y-blando/', 'El mapo como referencia para comparar'],
+    ['Meigancai, zhacai y mostaza', '/despensa/verduras-conservadas/', 'Identificar la verdura antes de sustituir'],
+  ] },
+];
+---
+<Site pageTitle="Índice de ingredientes" summary="Encuentra los ingredientes de Sichuan Experience por su función en el plato, desde los fermentados de Pixian hasta el arroz jazmín.">
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header">
+      <p class="eyebrow"><a href="/despensa/">Despensa</a></p>
+      <h1>Índice de ingredientes</h1>
+      <p>Del nombre de la etiqueta al uso en una receta, una compra o una prueba de cocina.</p>
+    </header>
+    <nav class="index-links" aria-label="Familias de ingredientes">
+      {groups.map((group) => <a class="text-link" href={`#${group.id}`}>{group.title} <span aria-hidden="true">↓</span></a>)}
+    </nav>
+    <div class="ingredient-index">
+      {groups.map((group) => <section id={group.id} aria-labelledby={`${group.id}-titulo`}>
+        <h2 id={`${group.id}-titulo`}>{group.title}</h2>
+        <ul role="list">{group.items.map(([name, href, note]) => <li><a href={href}>{name}</a><p>{note}</p></li>)}</ul>
+      </section>)}
+    </div>
+  </div>
+</Site>

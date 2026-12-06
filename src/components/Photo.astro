@@ -1,7 +1,7 @@
 ---
 import photos from '../data/photos.json';
 interface Props {
-  photo: { key: string; alt: string; caption: string };
+  photo: { key: string; alt: string; caption: string; label?: string; fit?: 'encuadre' | 'completa' };
   eager?: boolean;
   sizes?: string;
   caption?: boolean;
@@ -12,9 +12,9 @@ const data = photos[photo.key as keyof typeof photos];
 if (!data) throw new Error(`Fotografía sin registrar: ${photo.key}`);
 const photoUrl = (width: number) => `/images/${photo.key}-${width}.webp`;
 ---
-<figure class:list={['photo', className]}>
+<figure class:list={['photo', className, { 'photo-complete': photo.fit === 'completa' }]}>
   <img src={photoUrl(data.width)} srcset={data.widths.map((width) => `${photoUrl(width)} ${width}w`).join(', ')}
     {sizes} width={data.width} height={data.height} alt={photo.alt} loading={eager ? 'eager' : 'lazy'}
     fetchpriority={eager ? 'high' : 'auto'} decoding="async" />
-  {caption && <figcaption>{photo.caption}</figcaption>}
+  {caption && <figcaption>{photo.label && <strong>{photo.label}</strong>}{photo.caption}</figcaption>}
 </figure>

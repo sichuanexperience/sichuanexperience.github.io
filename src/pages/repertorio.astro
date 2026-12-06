@@ -1,0 +1,22 @@
+---
+import Site from '../layouts/Site.astro';
+import EntryList from '../components/EntryList.astro';
+import { entries, repertorio, selection, urlFor } from '../data/editorial';
+const all = await entries();
+const favorites = selection(all, repertorio);
+const other = selection(all, ['R3', 'R5', 'R8']);
+---
+<Site pageTitle="Repertorio de casa" summary="Accede directamente a las fichas del arroz frito, los tallarines alcalinos, el mapo tofu y el Gong Bao, además de las adaptaciones y pruebas.">
+  <div class="frame index-page" data-pagefind-ignore>
+    <header class="index-header">
+      <p class="eyebrow"><a href="/recetas/">Recetas</a></p>
+      <h1>Repertorio de casa</h1>
+      <p>Cuatro platos a los que el autor vuelve para cocinar, invitar y comparar una variable cada vez.</p>
+    </header>
+    <EntryList items={favorites} withPhoto recipeJump />
+    <section class="index-subsection" aria-labelledby="otras-recetas">
+      <h2 id="otras-recetas">Adaptaciones y primeras pruebas</h2>
+      <ul class="index-links" role="list">{other.map((entry) => <li><a href={urlFor(entry)}>{entry.data.title}</a></li>)}</ul>
+    </section>
+  </div>
+</Site>

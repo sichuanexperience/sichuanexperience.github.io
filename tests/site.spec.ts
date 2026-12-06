@@ -6,6 +6,8 @@ const pages = [
   ['/recetas/mapo-tofu/', 'mapo-tofu'],
   ['/tecnicas/tandas-y-almidon/', 'tecnica'],
   ['/despensa/fermentados-y-encurtidos/', 'despensa'],
+  ['/compras/', 'compras'],
+  ['/tecnicas/agua-en-el-marinado/', 'marinado'],
 ] as const;
 
 for (const width of [360, 768, 1440]) {
@@ -83,4 +85,36 @@ test('ruta inexistente conserva el estado HTTP 404', async ({ page }) => {
   const response = await page.goto('/pagina-ausente/');
   expect(response?.status()).toBe(404);
   await expect(page.getByRole('heading', { name: 'Página no encontrada' })).toBeVisible();
+});
+
+test('recetario rápido y secuencia fotográfica', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 900 });
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Abrir el recetario' }).click();
+  await expect(page.getByRole('heading', { name: 'Repertorio de casa', level: 1 })).toBeVisible();
+  await page.getByRole('link', { name: 'Ficha de cocina de Mapo tofu, al cuarto intento' }).click();
+  await expect(page).toHaveURL('/recetas/mapo-tofu/#ficha');
+  await expect(page.getByRole('heading', { name: 'Preparación' })).toBeVisible();
+  await page.getByRole('navigation', { name: 'Secuencias fotográficas' }).getByRole('link', { name: 'Del picado al tofu' }).click();
+  await expect(page).toHaveURL('/recetas/mapo-tofu/#mapo-entre-pruebas');
+  const sequence = page.getByRole('region', { name: 'Del picado al tofu' });
+  await expect(sequence.getByRole('img')).toHaveCount(3);
+  await expect(sequence.locator('img[loading="lazy"]')).toHaveCount(3);
+  await page.emulateMedia({ media: 'print' });
+  await expect(sequence).not.toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Ingredientes' })).toBeVisible();
+});
+
+test('índice de ingredientes y nuevas entradas en Pagefind', async ({ page }) => {
+  await page.goto('/ingredientes/');
+  await page.getByRole('link', { name: 'Vinagre negro', exact: true }).click();
+  await expect(page).toHaveURL('/despensa/vinagre-negro-y-hua-tiao/#vinagre-negro');
+  await expect(page.getByRole('heading', { name: 'Vinagre negro, el borde del agridulce' })).toBeVisible();
+  await page.getByRole('link', { name: 'Buscar' }).click();
+  const field = page.getByRole('searchbox', { name: 'Texto de búsqueda' });
+  await field.fill('yongxing');
+  await field.press('Enter');
+  await expect(page.locator('#buscar-resultados')).toContainText('Una cesta pequeña en Yongxing');
+  await page.getByRole('link', { name: 'Una cesta pequeña en Yongxing', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Formatos que merece la pena comparar' })).toBeVisible();
 });
