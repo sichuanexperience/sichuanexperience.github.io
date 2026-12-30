@@ -50,6 +50,7 @@ const mainSections = ['recetas', 'diario', 'tecnicas', 'despensa'] as const;
       <nav class="site-nav frame" aria-label="Navegación principal">
         {mainSections.map((key) => <a href={`/${key}/`} aria-current={section === key ? (pathname === `/${key}/` ? 'page' : 'location') : undefined}>{sections[key].name}</a>)}
         <a href="/compras/" aria-current={pathname === '/compras/' ? 'page' : undefined}>Compras</a>
+        <a href="/laboratorio/" aria-current={section === 'laboratorio' ? (pathname === '/laboratorio/' ? 'page' : 'location') : undefined}>Laboratorio</a>
         <a href="/glosario/" aria-current={pathname === '/glosario/' ? 'page' : undefined}>Glosario</a>
       </nav>
     </header>

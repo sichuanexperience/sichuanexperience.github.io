@@ -4,16 +4,20 @@ slug: secreto-dos-cocciones
 title: Un corte de cerdo, dos cocciones
 description: El secreto de cerdo pasó por la sartén en crudo y, al día siguiente, después de cocerlo en agua. Cada técnica mostró un sabor distinto.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 status: probado
 evidence: [bitacora, fotografia, fuente-externa]
 sources: [wang-cerdo]
 tags: [cerdo, salteado, variantes, fermentados]
-related: [R10, R1, D1, T2, T4, T5, P3]
+related: [R10, R1, D1, T2, T4, T5, P3, D7, L1]
 hero:
   key: secreto-ajetes
   alt: Secreto de cerdo salteado con ajetes en un plato cuadrado, con arroz en un cuenco aparte.
   caption: 26 de noviembre. Secreto fileteado en crudo, con ajetes y ajo. Se conserva una vista editorial de las dos tomas de ese plato.
+gallery:
+  - key: secreto-con-encurtidos
+    alt: Secreto salteado con verduras verdes y setas en un plato claro
+    caption: Una vista de la serie de secreto con chile verde encurtido, del 7 al 8 de diciembre.
 visuals:
   - id: del-corte-al-fuego
     title: Del corte al fuego
@@ -57,3 +61,7 @@ Se repitió la cocción directa con pimiento italiano, chile rojo fresco, ajo y 
 Freír por separado y reunir al final fue un gesto trasladado del [Gong Bao](/recetas/gong-bao/). En esta prueba siguió siendo una cocción directa de carne cortada en crudo. La cocción en agua es el paso que define el contraste del día 27.
 
 La [ficha del secreto con pimiento y puerro](/recetas/secreto-con-pimiento-y-puerro/#ficha) recoge esta última combinación y da una escala orientativa para repetir las dos tandas.
+
+## Con chile verde encurtido
+
+Entre el 7 y el 8 de diciembre hice una variante de doble cocción, <span lang="zh-Hans">泡椒回锅肉</span> (<span lang="zh-Latn-pinyin">pàojiāo huíguōròu</span>). Al secreto le puse chile verde encurtido O-Cha, shimeji, puerro y judías verdes largas, con una cucharadita corta de douchi y una cucharada de <span lang="zh-Latn-pinyin">méigāncài</span> ya hidratado. El fondo ácido del encurtido le dio otro sabor dentro de la misma familia de la doble cocción. En el [laboratorio](/laboratorio/perfiles-con-doubanjiang/) quiero probar cuánto se reconoce con un poco de pasta de Pixian.

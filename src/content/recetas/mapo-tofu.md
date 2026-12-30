@@ -4,13 +4,13 @@ slug: mapo-tofu
 title: Mapo tofu, al cuarto intento
 description: Cuatro pruebas cambiaron la relación entre tofu y carne, el servicio del arroz y el momento de incorporar la cayena y el huajiao.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 cookedAt: '2026-11-23'
 status: referencia
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [tofu, ligazon, pimienta-sichuan, fermentados]
-related: [D1, R3, R8, P1, P9, T4, T7]
-sources: [wang-mapo, usda-temperatura]
+related: [D1, R3, R8, P1, P9, T4, T7, D9, L2]
+sources: [chen-mapo, wang-mapo, usda-temperatura]
 chinese: { hanzi: 麻婆豆腐, pinyin: Mápó dòufu }
 hero:
   key: mapo-tofu-3
@@ -59,7 +59,7 @@ visuals:
 
 ## Una referencia con espacio para comparar
 
-La técnica de picar juntos chile seco y pimienta de Sichuan remite al <span lang="zh-Hans">刀口辣椒</span> (<span lang="zh-Latn-pinyin">dāokǒu làjiāo</span>) de Wang Gang. La versión doméstica empleó cayena y ligó la salsa en tandas, comprobando la consistencia entre cada incorporación. El tofu firme sigue como punto de partida. En diciembre se compró tofu blando para una futura comparación.
+La técnica de picar juntos chile seco y pimienta de Sichuan remite al <span lang="zh-Hans">刀口辣椒</span> (<span lang="zh-Latn-pinyin">dāokǒu làjiāo</span>) de Wang Gang. La versión doméstica empleó cayena y ligó la salsa en tandas, comprobando la consistencia entre cada incorporación. El tofu firme fue el punto de partida de noviembre. La compra de tofu blando abrió la comparación de diciembre.
 
 ## Cuatro pruebas, cuatro decisiones
 
@@ -68,3 +68,9 @@ El tofu fue durante mucho tiempo una asignatura pendiente. El 19 de noviembre ll
 La cuarta fijó la densidad preferida y el reparto de la cayena y el huajiao. El volumen que se usó aquella noche quedó sin medir con precisión. La señal que sí se conservó fue el brillo que se movía al inclinar la sartén. Si la salsa apenas despega de la cuchara, interesa corregir volumen antes de seguir ligando. Si los dados empiezan a rozarse y abrirse, conviene disminuir el movimiento y el hervor.
 
 El [tofu firme](/despensa/tofu-firme-y-blando/) permitió repetir tamaño de dados y manipulación. El picado quedó en segundo plano, repartido por el fondo. En los [fideos de boniato](/recetas/hormigas-trepando-al-arbol/), por el contrario, la firmeza de esos granos forma parte del bocado. La comparación ayuda a decidir cuánto picar para cada plato.
+
+## Diciembre · El dado blando
+
+Ahora trabajo también con tofu blando asiático. Mantengo dados amplios e intactos, carne fina integrada y salsa suficientemente melosa para rodearlos. Si hace falta, ligo en varias adiciones. Sigo repartiendo la cayena seca y el huajiao, fritos con cuidado y machacados, entre la ligazón y el acabado con verde crudo de cebolleta.
+
+Como referencia visual de Chengdu, en Chen Mapo Tofu me llamaron la atención los dados amplios, la carne fina y el color intenso de la salsa. Me queda por hacer una versión de poco picante con pimientos suaves y pedir el mapo en [El Sabor del Oriente](/diario/el-sabor-del-oriente/#para-otra-visita).

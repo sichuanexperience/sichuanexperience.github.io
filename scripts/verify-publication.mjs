@@ -3,6 +3,18 @@ import assert from 'node:assert/strict';
 const base = new URL(process.argv[2] ?? 'https://sichuanexperience.github.io/');
 const paths = [
   ['/', 'Leer la historia del Gong Bao'],
+  ['/diario/el-sabor-del-oriente/', 'Probado fuera de casa'],
+  ['/diario/compras-de-diciembre/', '25,23 €'],
+  ['/laboratorio/', 'Laboratorio de sabores'],
+  ['/laboratorio/perfiles-con-doubanjiang/', 'Cantidades propuestas para los ensayos'],
+  ['/laboratorio/referencias-y-recetas-por-explorar/', 'Referencias y recetas por explorar'],
+  ['/recetas/cerdo-yuxiang/', 'R7'],
+  ['/recetas/judias-verdes-ganbian/', 'R9'],
+  ['/recetas/berenjena-al-vapor/', 'R11'],
+  ['/recetas/panceta-con-meigancai-al-vapor/', 'Antes de cocinar al vapor'],
+  ['/despensa/fuzhu-y-embutido/', 'Fúzhú y embutido de cinco aromas'],
+  ['/tecnicas/vaporera-de-bambu/', 'La cazuela de 19 centímetros'],
+  ['/images/coliflor-delicias-640.webp', 'image/webp'],
   ['/recetas/gong-bao/', 'Gong Bao en dos tiempos'],
   ['/recetas/mapo-tofu/', 'Mapo tofu, al cuarto intento'],
   ['/recetas/secreto-con-pimiento-y-puerro/', 'Secreto con pimiento y puerro'],

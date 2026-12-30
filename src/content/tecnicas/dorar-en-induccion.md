@@ -4,11 +4,11 @@ slug: dorar-en-induccion
 title: Qué cabe dorar en una placa doméstica
 description: Dos sartenes en una zona de inducción de 18,5 cm y tres decisiones sobre carga, película de grasa y fondos que vale la pena recuperar.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 status: probado
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [induccion, salteado, ligazon]
-related: [T1, R1, R3, D2, T2]
+related: [T1, R1, R3, D2, T2, T8]
 sources: [debuyer-campesina]
 visuals:
   - id: dos-superficies
@@ -34,3 +34,7 @@ El arroz aprovecha las paredes altas para el movimiento de ola. En la prueba dom
 ## El fondo que acaba en el plato
 
 En el [salteado campestre](/recetas/salteado-campestre/), el inoxidable dejó una capa adherida de carne tostada. El primer cacillo de líquido sirvió para despegarla y el segundo para mantener el pequeño guiso de los pimientos. La maicena entró al final. En el [arroz frito](/recetas/arroz-frito-sin-huevo/), el fondo de panceta se trabajó con un toque de vino y se dejó como película aromática para los granos. La elección de sartén acompaña al acabado que se busca, de un arroz suelto a una salsa para recoger con pan.
+
+## Dos cuchillos en casa
+
+El cuchillo chino Gensen me resulta cómodo para aplanar y picar jengibre, y para el picado que quiero dejar algo grueso. Mantiene un filo estable y muerde algo menos en pieles finas. Con el Global hago mejor las julianas largas y el cebollino fino. Ha ido ganando pequeños microdientes con el uso. En sartén suelo tirar de aceite de oliva y reservo el de girasol para algunas frituras.

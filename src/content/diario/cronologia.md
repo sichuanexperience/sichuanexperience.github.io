@@ -4,11 +4,11 @@ slug: cronologia
 title: Cinco semanas de fogones
 description: De las primeras patatas crujientes al Gong Bao y los fideos de boniato. Una cronología de cambios de técnica, sabor y criterio.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 status: documentado
 evidence: [bitacora, fotografia]
 tags: [arroz, variantes, tofu, salteado]
-related: [R1, R2, R4, R6, D2, D3]
+related: [R1, R2, R4, R6, D2, D3, D7, D8, D9]
 ---
 
 ## Octubre y primera mitad de noviembre
@@ -44,3 +44,14 @@ En cinco semanas cambió lo que se miraba al terminar. Al principio bastaba con 
 Hay cuatro inflexiones que se pueden seguir desde la misma tabla. El [lomo de los tallarines](/tecnicas/agua-en-el-marinado/) fijó un orden de marinado. El [arroz con tres fermentados](/despensa/doubanjiang-tianmianjiang-douchi/) dio al sofrito una proporción repetible. El [mapo](/recetas/mapo-tofu/#mapo-entre-pruebas) enseñó a observar el movimiento de la salsa al servir. Y la serie de [Gong Bao](/diario/repetir-mientras-el-sabor-esta-fresco/) mostró cuánto cambia el acabado cuando la cocina está preparada para reunir y servir.
 
 La primera cesta de octubre llevó col, brotes, tallarines y condimentos que ya tenían tarea. La de [Yongxing](/diario/compra-yongxing/) traía también preguntas para otro día, como el tofu blando o la comparación entre marcas de doubanjiang. El [repertorio de casa](/repertorio/) reúne los platos fijados a partir de esas pruebas.
+
+## Del 6 al 28 de diciembre
+
+Las primeras pruebas de [judías en seco y cerdo yuxiang](/diario/diciembre-entre-sarten-y-vapor/) dieron paso a una tanda de compras, dos descubrimientos con la vaporera y una primera comida de contraste fuera de casa.
+
+| Fecha | Apunte |
+| --- | --- |
+| 6–12 de diciembre | Judías salteadas en seco, cerdo yuxiang y secreto con encurtido. El cabecero guisado y la segunda prueba de los fideos llegaron el día 9. |
+| 15–19 de diciembre | [Cesta de mercado](/diario/compras-de-diciembre/), arroz frito con embutido, fúzhú y salteado con patata. |
+| 22–26 de diciembre | [Berenjena](/recetas/berenjena-al-vapor/) y [panceta con méigāncài](/recetas/panceta-con-meigancai-al-vapor/) en la vaporera de bambú. |
+| 28 de diciembre | [Gong Bao y coliflor en Delicias](/diario/el-sabor-del-oriente/) y reposición de arroz, vino y soja. |

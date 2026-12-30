@@ -4,12 +4,12 @@ slug: gong-bao
 title: Gong Bao en dos tiempos
 description: Dos cenas separadas por un día. El pollo ganó suavidad, el agridulce se definió y el cacahuete llegó a la mesa todavía crujiente.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 cookedAt: '2026-12-01'
 status: referencia
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [pollo, chile, ligazon, salteado]
-related: [T1, R8, P1, D1, P4, P5, T3, D4]
+related: [T1, R8, P1, D1, P4, P5, T3, D4, D9, L1]
 sources: [wang-gong-bao, usda-temperatura]
 chinese: { hanzi: 宫保鸡丁, pinyin: Gōngbǎo jīdīng }
 hero:
@@ -66,8 +66,14 @@ La segunda ejecución fue la preferida. Cambiaron a la vez el corte, el marinado
 
 ## La salsa que se puede reconstruir
 
-La segunda prueba se recuerda por el vinagre negro más definido y una capa de salsa fina. La reconstrucción parte de tres cucharaditas de [Hua Tiao](/despensa/vinagre-negro-y-hua-tiao/#hua-tiao) y aproximadamente una y media de [vinagre negro](/despensa/vinagre-negro-y-hua-tiao/#vinagre-negro). El azúcar se recuerda alrededor de 3 g. La cantidad exacta de almidón y soja clara quedó abierta. La soja oscura había entrado con el pollo y se omitió de la salsa esa noche. El resultado gustó por cómo llegaban juntos el ácido, el aroma tostado y el cacahuete.
+La segunda prueba se recuerda por el vinagre negro más definido y una capa de salsa fina. La reconstrucción parte de tres cucharaditas de [Hua Tiao](/despensa/vinagre-negro-y-hua-tiao/#hua-tiao) y aproximadamente una y media de [vinagre negro](/despensa/vinagre-negro-y-hua-tiao/#vinagre-negro). El azúcar se recuerda alrededor de 3 g. La cantidad exacta de almidón, agua y soja clara quedó abierta. La soja oscura había entrado con el pollo y se omitió de la salsa esa noche. El resultado gustó por cómo llegaban juntos el ácido, el aroma tostado y el cacahuete.
 
 ## Qué conservar al repetir
 
 Hasta el 3 de diciembre se volvió a cocinar el plato, ajustando cantidades por intuición. Para comprobar un cambio concreto, inténtalo con el mismo [orden de marinado](/tecnicas/agua-en-el-marinado/), el mismo tamaño de dado y el mismo acabado. La segunda ejecución combinó marinado, más tostado del chile, menos huajiao y tandas de fritura. Esa combinación es el punto de partida preferido. El sonido del cacahuete al morder sigue siendo la manera más directa de comprobar que llegó a tiempo.
+
+## Lo que quiero probar después de la visita
+
+El [Gong Bao de Delicias](/diario/el-sabor-del-oriente/#el-gong-bao-que-fui-a-buscar) me resultó familiar y dejó más entumecimiento que el mío. Para comparar, quiero mantener el chile y reservar parte del huajiao recién tostado y molido para el acabado. Miraré el color y la ligazón de la salsa en otra tanda. La versión con menos erjingtiao ya resultó llevadera al compartirla.
+
+En noviembre usé cacahuetes que ya venían fritos. El 23 de diciembre decidí freírlos en casa para la próxima vez. También me interesa sustituir parte del pollo por seta de cardo bien salteada y con mordida. En mi salsa de referencia el agridulce y el chile tostado tienen el protagonismo.

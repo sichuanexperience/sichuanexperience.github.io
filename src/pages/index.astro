@@ -1,10 +1,10 @@
 ---
 import Site from '../layouts/Site.astro';
 import Photo from '../components/Photo.astro';
-import { entries, urlFor, descriptor, edition, sections, selection } from '../data/editorial';
+import { entries, urlFor, descriptor, edition, statuses, selection } from '../data/editorial';
 const all = await entries();
 const [cover, mapo, arroz, hormigas, cerdo, mercado] = selection(all, ['R6', 'R4', 'R1', 'R8', 'D2', 'P2']);
-const newStories = selection(all, ['T3', 'P5', 'D6']);
+const newStories = selection(all, ['D9', 'R12', 'L1']);
 ---
 <Site>
   <div class="frame home" data-pagefind-ignore>
@@ -21,7 +21,7 @@ const newStories = selection(all, ['T3', 'P5', 'D6']);
       <Photo photo={cover.data.hero!} class="cover-photo" eager sizes="(max-width: 760px) 100vw, (max-width: 1200px) 53vw, 660px" caption={false} />
       <p class="cover-credit"><span lang="zh-Hans">宫保鸡丁</span><span>Gong Bao · Segunda prueba, 1 de diciembre</span></p>
     </section>
-    <nav class="edition-paths" aria-label="Explorar la segunda edición">
+    <nav class="edition-paths" aria-label="Explorar el sitio">
       <a href="/tecnicas/">Técnicas de cocina <span aria-hidden="true">↗</span></a>
       <a href="/ingredientes/">Índice de ingredientes <span aria-hidden="true">↗</span></a>
       <a href="/compras/">Compras y hallazgos <span aria-hidden="true">↗</span></a>
@@ -48,8 +48,8 @@ const newStories = selection(all, ['T3', 'P5', 'D6']);
       <header class="section-header"><h2 id="ampliacion">En esta edición</h2></header>
       <div class="story-grid edition-stories">
         {newStories.map((entry) => <article>
-          <Photo photo={entry.data.hero!} sizes="(max-width: 650px) 100vw, 30vw" caption={false} />
-          <p class="eyebrow">{entry.data.id === 'D6' ? 'Compras' : sections[entry.collection].name}</p>
+          {entry.data.hero && <Photo photo={entry.data.hero} sizes="(max-width: 650px) 100vw, 30vw" caption={false} />}
+          <p class="eyebrow">{statuses[entry.data.status]}</p>
           <h3><a href={urlFor(entry)}>{entry.data.title}</a></h3>
           <p>{entry.data.description}</p>
         </article>)}

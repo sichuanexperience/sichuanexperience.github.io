@@ -19,7 +19,8 @@ const article = z.object({
   publishedAt: day,
   updatedAt: day,
   cookedAt: day.optional(),
-  status: z.enum(['probado', 'referencia', 'adaptacion', 'propuesta', 'documentado', 'pendiente']),
+  visitedAt: day.optional(),
+  status: z.enum(['probado', 'referencia', 'adaptacion', 'propuesta', 'documentado', 'pendiente', 'restaurante', 'investigacion']),
   evidence: z.array(z.enum(['bitacora', 'fotografia', 'fuente-externa', 'etiqueta', 'propuesta'])).min(1),
   tags: z.array(slug).min(1),
   related: z.array(z.string()).min(1),
@@ -55,5 +56,6 @@ export const collections = {
   diario: defineCollection({ loader: collection('diario'), schema: article }),
   tecnicas: defineCollection({ loader: collection('tecnicas'), schema: article }),
   despensa: defineCollection({ loader: collection('despensa'), schema: article }),
+  laboratorio: defineCollection({ loader: collection('laboratorio'), schema: article }),
   reflexiones: defineCollection({ loader: collection('reflexiones'), schema: article }),
 };

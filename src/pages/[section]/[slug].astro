@@ -35,6 +35,7 @@ const structured = {
       {data.chinese && <p class="chinese-title"><span lang="zh-Hans">{data.chinese.hanzi}</span> <span lang="zh-Latn-pinyin">{data.chinese.pinyin}</span></p>}
       <p class="dek">{data.description}</p>
       {data.cookedAt && <p class="article-date">Prueba del <time datetime={data.cookedAt}>{displayDate(data.cookedAt)}</time></p>}
+      {data.visitedAt && <p class="article-date">Visita del <time datetime={data.visitedAt}>{displayDate(data.visitedAt)}</time></p>}
       {recipe && <a class="text-link" href="#ficha">Ir a la ficha <span aria-hidden="true">↓</span></a>}
       {visuals.length > 0 && <nav class="article-jumps" aria-label="Secuencias fotográficas">
         {visuals.map((block) => <a class="text-link" href={`#${block.id}`}>{block.title} <span aria-hidden="true">↓</span></a>)}

@@ -4,11 +4,11 @@ slug: arroz-frito-sin-huevo
 title: Arroz frito sin huevo
 description: Panceta cocida y dorada, tres fermentados a partes iguales y dos vueltas de sartén para conservar el grano suelto.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 status: referencia
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [arroz, cerdo, fermentados, induccion]
-related: [D1, D2, T1, P1, F1, P3, P8, T6]
+related: [D1, D2, T1, P1, F1, P3, P8, T6, P10, L1]
 sources: [chuka-arroz, nhs-arroz, aesan-arroz]
 chinese: { hanzi: 回锅肉炒饭, pinyin: Huíguōròu chǎofàn }
 hero:
@@ -60,3 +60,9 @@ El huevo se dejó fuera desde el principio. Era una manera de dar todo el espaci
 Si se forman bloques, comprueba primero el arroz frío y la carga. Separarlo con la espátula antes de añadir más líquido ayuda a conservar el grano. Si la sartén queda aceitosa, reduce la grasa que dejas de la panceta antes de trabajar el fermentado. El fondo se busca rojo y fragante, y conviene bajar la potencia si la pasta empieza a oscurecerse demasiado deprisa. El verde final tiene que oler todavía a cebolleta fresca.
 
 La [panceta previamente cocida](/diario/secreto-dos-cocciones/) permite concentrar el tostado al principio. Los [tres fermentados](/despensa/doubanjiang-tianmianjiang-douchi/) dan después un fondo más oscuro que el de los tallarines. La primera comparación de [arroz jazmín](/despensa/arroz-jazmin-en-arrocera/) se hizo en blanco. La ficha de R1 sigue valiendo como escala de trabajo para averiguar qué cambia al freírlo.
+
+## Arroz con embutido de cinco aromas
+
+A mediados de diciembre aproveché arroz blanco cocido sin sal. Salteé secreto, [embutido de cinco aromas](/despensa/fuzhu-y-embutido/#embutido-de-cinco-aromas), oreja de madera y col china, sobre todo de la penca y con algo de verde. Aplané las pencas anchas y las corté al bies. El embutido fue cortado en diagonal y luego por la mitad. Sazoné con soja clara, oscura y un toque de glutamato. En esta tanda dejé fuera el huevo y el fondo de tres fermentados. Para repetirla preparo el embutido según el envase y utilizo el arroz enfriado y guardado como indico en la ficha.
+
+El plato entero quedó en unos 480–500 g para una ración, con el arroz ya cocinado y todo el salteado. Me gustó reconocer cada trozo de embutido entre el arroz y la verdura. Para otra tanda me apetece probar el huevo. La idea de usar longaniza de Graus, secreto y alguna seta sigue en el cuaderno.

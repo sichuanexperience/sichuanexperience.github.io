@@ -4,7 +4,7 @@ import EntryList from '../components/EntryList.astro';
 import { entries, repertorio, selection, urlFor } from '../data/editorial';
 const all = await entries();
 const favorites = selection(all, repertorio);
-const other = selection(all, ['R10', 'R3', 'R5', 'R8']);
+const other = selection(all, ['R10', 'R3', 'R5', 'R7', 'R8', 'R9', 'R11', 'R12']);
 ---
 <Site pageTitle="Repertorio de casa" summary="Accede directamente a las fichas del arroz frito, los tallarines alcalinos, el mapo tofu y el Gong Bao, además de las adaptaciones y pruebas.">
   <div class="frame index-page" data-pagefind-ignore>

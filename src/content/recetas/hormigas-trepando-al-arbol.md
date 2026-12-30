@@ -4,18 +4,22 @@ slug: hormigas-trepando-al-arbol
 title: Hormigas trepando al árbol
 description: Fideos de boniato, cerdo picado a cuchillo y dos verdes de acabado. Una primera prueba fragante con un punto de fideo por ajustar.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 cookedAt: '2026-12-05'
 status: probado
 evidence: [bitacora, fotografia, fuente-externa]
 tags: [fideos, cerdo, chile, pimienta-sichuan]
-related: [R2, R4, D3, P1, P5, P6, T4, T5, T7]
+related: [R2, R4, D3, P1, P5, P6, T4, T5, T7, D7]
 sources: [wang-hormigas, usda-temperatura]
 chinese: { hanzi: 蚂蚁上树, pinyin: Mǎyǐ shàng shù }
 hero:
   key: hormigas-arbol
   alt: Fideos finos de boniato en un plato blanco, con granos de cerdo y puntos verdes de cebolleta.
   caption: Primera ejecución, 5 de diciembre. El picado quedó firme y los fideos, más blandos de lo buscado.
+gallery:
+  - key: hormigas-segunda-prueba
+    alt: Cuenco de fideos de boniato con carne picada y palillos al lado
+    caption: Repetición del 9 de diciembre, centrada en el punto del fideo.
 recipe:
   basis: Las cantidades son orientativas para una próxima prueba. La primera cena confirma los ingredientes principales y el acabado, con dosis sin registrar.
   ingredients:
@@ -61,3 +65,7 @@ El conjunto gustó por su final herbáceo y por la pimienta verde, que evocaba h
 El Lameizi ya había mostrado mucha sal al probarlo del tarro. Esa sazón pide cautela antes de ajustar con soja. El picado a cuchillo permitió que hubiese algo firme que morder entre las hebras.
 
 El defecto se veía al levantar los fideos. Tomaron demasiado líquido entre la preparación previa y el acabado. Para la [próxima prueba](/despensa/boniato-bambu-oreja/#fideo-de-boniato), deja la misma salsa y cambia solo la hidratación previa, o al revés. Si además se quiere probar apio, conviene hacerlo en otra ocasión. La primera noche ya permite conservar el corte, el volumen aproximado de verdes y el momento de incorporarlos.
+
+## Otra prueba con el fideo
+
+Volví a cocinar los fideos de boniato con carne picada el 9 de diciembre, pendiente del tiempo de hidratación y de cómo respondían al juntarlos con la salsa. Esta vez volví a mirar cuánto se ablandan todavía al final de la cocción. Queda por ajustar el remojo según el fideo y anotar el punto al escurrirlo.

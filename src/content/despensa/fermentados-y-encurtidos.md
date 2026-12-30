@@ -4,11 +4,11 @@ slug: fermentados-y-encurtidos
 title: Fermentados, chiles y el fondo de la sartén
 description: Una guía funcional de las pastas, granos y encurtidos que entraron en la despensa y de las comparaciones aún pendientes.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 status: documentado
 evidence: [bitacora, fotografia, etiqueta, fuente-externa]
 tags: [fermentados, chile, pimienta-sichuan, mercado]
-related: [P2, R1, R4, T2, D3]
+related: [P2, R1, R4, T2, D3, P10, L1, D8]
 sources: [pixian-ig, pixian-elaboracion]
 hero:
   key: tallos-y-condimentos
@@ -45,3 +45,9 @@ Para contrastar un condimento, conviene anotar marca y variante, dosis por raci�
 ## Seguir un ingrediente hasta el plato
 
 El [índice de ingredientes](/ingredientes/) permite llegar directamente al uso de cada condimento. Para comparar cortes y dosis, consulta [tres fermentados, tres trabajos](/despensa/doubanjiang-tianmianjiang-douchi/). Las fotos de [chiles secos y en tarro](/despensa/chiles-secos-y-encurtidos/) conservan las etiquetas que guiaron la compra. Las [verduras conservadas](/despensa/verduras-conservadas/) tienen su propia nota de usos probados y ensayos pendientes.
+
+## Lo que uso a finales de diciembre
+
+En la mesa de trabajo tengo soja clara y oscura Lee Kum Kee, ostras Lee Kum Kee, vinagre negro, Hua Tiao para cocinar y aceite de sésamo tostado para rematar. Para el wok elijo el aromático que me interesa en cada plato. El anís estrellado, la canela y el comino esperan usos separados. El 28 puse a secar piel de mandarina en casa, un apunte para explorar junto con el <span lang="zh-Hans">陈皮</span> (<span lang="zh-Latn-pinyin">chénpí</span>) envejecido.
+
+El arroz jazmín Royal Umbrella me gusta blanco y sin sal para acompañar. Con col china, repollo, puerro en lugar de ajetes en invierno y pimiento verde italiano tengo margen para adaptar según el mercado. En el [laboratorio de sabores](/laboratorio/perfiles-con-doubanjiang/) quiero ver cuánto cambia el plato cuando la pasta de Pixian lleva el peso del sofrito.

@@ -7,6 +7,9 @@ const pages = [
   ['/tecnicas/tandas-y-almidon/', 'tecnica'],
   ['/despensa/fermentados-y-encurtidos/', 'despensa'],
   ['/compras/', 'compras'],
+  ['/diario/el-sabor-del-oriente/', 'restaurante'],
+  ['/laboratorio/perfiles-con-doubanjiang/', 'perfiles'],
+  ['/recetas/panceta-con-meigancai-al-vapor/', 'panceta-al-vapor'],
   ['/tecnicas/agua-en-el-marinado/', 'marinado'],
 ] as const;
 

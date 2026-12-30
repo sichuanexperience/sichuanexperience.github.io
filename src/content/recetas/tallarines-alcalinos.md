@@ -4,11 +4,11 @@ slug: tallarines-alcalinos
 title: Tallarines alcalinos con lomo
 description: Un marinado por fases, trigo firme y una salsa medida por cucharaditas para que pasta, verdura y carne lleguen juntas a su punto.
 publishedAt: '2026-12-06'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-30'
 status: referencia
 evidence: [bitacora, fotografia, etiqueta, fuente-externa]
 tags: [cerdo, fideos, salteado, fermentados]
-related: [R1, T1, P1, D1, P3, P4, T3]
+related: [R1, T1, P1, D1, P3, P4, T3, D3]
 sources: [awei-tallarines, usda-temperatura]
 hero:
   key: tallarines-qingtian
@@ -66,3 +66,7 @@ En las pruebas apareció otra buena manera de preparar la carne. La panceta coci
 ## Dos puntos que se deciden con la vista
 
 La hebra escurrida debe poder levantarse con palillos sin arrastrar un bloque entero. Al volver el lomo y entrar la salsa, basta cubrir las hebras con brillo. Si hay agua libre de los brotes o de la col, deja espacio y recupera calor antes de añadir más líquido. En el cuenco de marinado, el agua de [R2 entra antes de la maicena](/tecnicas/agua-en-el-marinado/), un orden distinto del que siguen los condimentos del fideo.
+
+## Un acompañamiento más sencillo
+
+Para servir los Qingtian Jiangshui al lado de otro plato, me basta como base soja clara, aceite de sésamo tostado y cebollino plano. En el menú previsto del 12 de diciembre también se planteó algo de caldo. La salsa de la ficha sigue siendo la variante que preparo con lomo marinado y media cucharadita de tianmianjiang. El vinagre cambia según la versión.

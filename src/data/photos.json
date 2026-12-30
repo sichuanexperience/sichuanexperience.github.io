@@ -26,6 +26,51 @@
       1120
     ]
   },
+  "berenjena-al-vapor": {
+    "height": 719,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "cabecero-con-meigancai": {
+    "height": 1237,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "cazuela-crema-con-tapa": {
+    "height": 821,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "cerdo-yuxiang-diciembre": {
+    "height": 1030,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "cesta-diciembre-zaragoza": {
+    "height": 1120,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
   "chile-seco-en-segmentos": {
     "height": 938,
     "width": 960,
@@ -53,6 +98,15 @@
       960
     ]
   },
+  "coliflor-delicias": {
+    "height": 657,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
   "doubanjiang-dandan-estante": {
     "height": 814,
     "width": 884,
@@ -73,6 +127,33 @@
   },
   "douchi-primeras-compras": {
     "height": 1192,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "embutido-cinco-aromas": {
+    "height": 566,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "embutido-verdura-patata": {
+    "height": 1357,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "erjingtiao-hein": {
+    "height": 888,
     "width": 960,
     "widths": [
       360,
@@ -129,6 +210,15 @@
       1106
     ]
   },
+  "gong-bao-delicias": {
+    "height": 709,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
   "hormigas-arbol": {
     "height": 1045,
     "width": 1043,
@@ -139,6 +229,24 @@
       800,
       960,
       1043
+    ]
+  },
+  "hormigas-segunda-prueba": {
+    "height": 1102,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "judias-ganbian-diciembre": {
+    "height": 1175,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
     ]
   },
   "lameizi-chile-picado": {
@@ -229,8 +337,26 @@
       960
     ]
   },
+  "panceta-montaje-previo": {
+    "height": 635,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
   "paquete-fideos-boniato": {
     "height": 1214,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "puesto-huangyacai": {
+    "height": 1253,
     "width": 960,
     "widths": [
       360,
@@ -285,6 +411,15 @@
       800,
       960,
       1200
+    ]
+  },
+  "secreto-con-encurtidos": {
+    "height": 786,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
     ]
   },
   "secreto-corte-ajetes": {
@@ -380,6 +515,24 @@
   },
   "tofu-vitrina-yongxing": {
     "height": 684,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "tres-conservas-diciembre": {
+    "height": 1213,
+    "width": 960,
+    "widths": [
+      360,
+      640,
+      960
+    ]
+  },
+  "vaporera-con-plato": {
+    "height": 707,
     "width": 960,
     "widths": [
       360,
